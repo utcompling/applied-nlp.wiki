@@ -1,2 +1,6 @@
 * [[Home]]
 * [[Syllabus]]
+* [[Schedule]]
+* [[Assignments]]
+* [[Exercises]]
+* [[Links]]
