@@ -1,21 +1,24 @@
-### Books
+## Books
 
-* Natural Language Processing
-  * Jurafsky and Martin, [Speech and Language Processing](http://www.cs.colorado.edu/~martin/slp.html)
-  * Manning and Schuetze, Foundations of Statistical Natural Language Processing
-  * NLTK
-* Machine Learning
-  * Bishop, Pattern Recognition and Machine Learning
-  * Murphy, Machine Learning
-* Scala
-  * Horstmann's Scala for the Impatient. (Free PDF of the first nine chapters is available for free from Typesafe!)
-  * Odersky et al's Programming in Scala (2nd edition) is excellent, though assumes one knows Java already. (Odersky is the creator of the Scala language.)
-  * Wampler and Payne's Programming Scala is available for free online.
-  * Pollack's Beginning Scala might be more introductory, though it is currently two years old and perhaps a bit out of date by now.
-  * For other options, see this list of books for learning Scala.
-* Other 
-  * White, Hadoop: The Definitive Guide
-  * Manning et al, Introduction to Information Retrieval
+### Natural Language Processing
+* Jurafsky and Martin, [Speech and Language Processing](http://www.cs.colorado.edu/~martin/slp.html)
+* Manning and Schuetze, [Foundations of Statistical Natural Language Processing](http://www-nlp.stanford.edu/fsnlp/)
+* Bird, Klein and Loper, [Natural Language Processing with Python](http://nltk.org/book/)
+
+### Machine Learning
+* Bishop, Pattern Recognition and Machine Learning
+* Murphy, Machine Learning
+
+### Scala
+* Horstmann, Scala for the Impatient. (Free PDF of the first nine chapters is available for free from Typesafe)
+* Odersky et al, Programming in Scala (2nd edition) is excellent, though assumes one knows Java already. (Odersky is the creator of the Scala language.)
+* Wampler and Payne, Programming Scala is available for free online.
+* Pollack, Beginning Scala
+* For other options, see this list of books for learning Scala.
+
+### Other 
+* White, Hadoop: The Definitive Guide
+* Manning et al, Introduction to Information Retrieval
 
 ### Scala tutorials
 * My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
