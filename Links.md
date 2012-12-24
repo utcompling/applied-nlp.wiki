@@ -1,6 +1,7 @@
 ### Books
+
 * Natural Language Processing
-  * Jurafsky and Martin, Speech and Language Processing
+  * Jurafsky and Martin, [Speech and Language Processing|http://www.cs.colorado.edu/~martin/slp.html]
   * Manning and Schuetze, Foundations of Statistical Natural Language Processing
   * NLTK
 * Machine Learning
