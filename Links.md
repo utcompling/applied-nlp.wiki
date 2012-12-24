@@ -20,7 +20,7 @@
 * White, Hadoop: The Definitive Guide
 * Manning et al, Introduction to Information Retrieval
 
-### Scala tutorials
+## Scala tutorials
 * My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
   1. The Scala REPL, expressions, variables, basic types, simple functions, saving and running programs, comments
   2. Tuples, Lists, methods on Lists and Strings
@@ -46,9 +46,11 @@
 * Stackoverflow Scala Tutorial: organized links to answers on Stackoverflow that cover many questions in Scala.
     
 
-### Applications and Toolkits
+## Applications and Toolkits
 
-* Natural language processing and machine learning
+### Natural language processing and machine learning
+  * Chalk
   * OpenNLP
   * Mallet
   * Junto
+
