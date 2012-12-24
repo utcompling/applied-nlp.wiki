@@ -1,11 +1,11 @@
-**Course**: _LIN386M  Applied Natural Language Processing_
-**Semester**: _Spring 2013_
+* **Course**: _LIN386M  Applied Natural Language Processing_
+* **Semester**: _Spring 2013_
 
 ### Instructor Contact Information
-Jason Baldridge
-office hours:  TBA
-office: CLA
-email: jasonbaldridge@gmail.com
+* Jason Baldridge
+* office hours:  TBA
+* office: CLA
+* email: jasonbaldridge@gmail.com
 
 ### Prerequisites
 
