@@ -33,21 +33,21 @@ Text analytics is an applied arm of the field of computational linguistics, whic
 
 The foremost goal of this course is to expose the student to the core techniques and applications of text analysis. By the end, students will understand the motivations for and capabilities of several core natural language processing and machine learning algorithms and techniques used in text analysis, including:
 
-    regular expressions
-    vector space models
-    clustering (e.g. k-means)
-    classification (e.g. naive Bayes, perceptrons, and maximum entropy)
-    n-gram language models
-    topic models
-    part-of-speech tagging
-    named entity recognition
+* regular expressions
+* vector space models
+* clustering (e.g. k-means)
+* classification (e.g. naive Bayes, perceptrons, and maximum entropy)
+* n-gram language models
+* topic models
+* part-of-speech tagging
+* named entity recognition
 
 We will show, on a few chosen topics, how natural language processing builds on and uses the fundamental data structures and algorithms presented in this course. In particular, we will discuss:
 
-    authorship attribution
-    sentiment analysis
-    information extraction
-    geolocation
+* authorship attribution
+* sentiment analysis
+* information extraction
+* geolocation
 
 Students will learn to write non-trivial programs for natural language processing that take advantage of existing open source toolkits.
 
