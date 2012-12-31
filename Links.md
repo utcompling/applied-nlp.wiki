@@ -48,9 +48,12 @@
 
 ## Applications and Toolkits
 
+**Note**: These lists are not meant to be exhaustive.
+
 ### Natural language processing and machine learning
-  * Chalk
-  * OpenNLP
-  * Mallet
-  * Junto
+  * [Chalk](https://github.com/jasonbaldridge/chalk): my evolving Scalafication of OpenNLP (see below)
+  * [OpenNLP](http://opennlp.apache.org): a Java toolkit for NLP 
+  * [Breeze](https://github.com/scalanlp/breeze): a Scala toolkit for NLP and learning
+  * [Mallet](http://mallet.cs.umass.edu/): a Java toolkit for NLP that includes many classifiers and topic modeling
+  * [Junto](https://github.com/parthatalukdar/junto): a Java/Scala toolkit for label propagation
 
