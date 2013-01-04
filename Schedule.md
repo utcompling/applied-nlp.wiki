@@ -4,12 +4,12 @@
 
 ***
 
-Week 1. January 14
+### Week 1. January 14
 * Topics
   * NLP overview
   * Scala
 
-Week 2. January 21
+### Week 2. January 21
 * Topics
   * Regular expressions
 
