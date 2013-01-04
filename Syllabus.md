@@ -29,9 +29,9 @@ There will be XYZ homework assignments. Assignments will be updated on the assig
 
 ### Goals and Overview
 
-Text analytics is an applied arm of the field of computational linguistics, which has experienced significant growth in the last two decades. Some of the most important factors behind this include the use of machine learning techniques, the availability of large (sometimes annotated) corpora (including the web itself), and the availability of relatively cheap and powerful computers. Together, these factors have played a major part in making computational linguistics very relevant in applied settings.
+Natural language processing is an applied arm of the field of computational linguistics, which has experienced significant growth in the last two decades. Some of the most important factors behind this include the use of machine learning techniques, the availability of large (sometimes annotated) corpora (including the web itself), and the availability of relatively cheap and powerful computers. Together, these factors have played a major part in making computational linguistics very relevant in applied settings. In industry, the use of natural language processing techniques is often referred to as text analytics.
 
-The foremost goal of this course is to expose the student to the core techniques and applications of text analysis. By the end, students will understand the motivations for and capabilities of several core natural language processing and machine learning algorithms and techniques used in text analysis, including:
+The foremost goal of this course is to expose the student to the core techniques and applications of natural language processing. By the end, students will understand the motivations for and capabilities of several core natural language processing and machine learning algorithms and techniques used in text analysis, including:
 
 * regular expressions
 * vector space models
@@ -57,16 +57,15 @@ See the course schedule for details.
 
 ### Course Requirements
 
-The course grade is based on XYZ assignments. 
+The course grade is based on N assignments and an ongoing course project that involves building an automated Twitter user that employs natural language processing to inform its actions.
 
-This scale is inspired by typical British grading scale. It allows us to give you a better sense of where you can improve, taking off points, but still giving an A for quality work. Also, if you get 90+, it means you did an amazingly good job, above and beyond expectations.
-
-Attendance is not required, and it is not used as part of determining the grade.
+Attendance is required since there will be many in class exercises and discussions.
 
 ### Extension Policy
 
 Homework must be turned in on the due date in order to receive credit. Late homework will be accepted only under exceptional circumstances (e.g., medical or family emergency) and at the discretion of the instructor (e.g. exceptional denotes a rare event).  This policy allowing for exceptional circumstances is not a right, but a privilege and courtesy to be used when needed and not abused. Should you encounter such circumstances, simply email assignment to instructor and note "late submission due to exceptional circumstances". You do not need to provide any further justification or personally revealing information regarding the details. 
-Academic Honor Code
+
+### Academic Honor Code
 
 You are encouraged to discuss assignments with classmates, but all written submission must reflect your own, original work. If in doubt, ask the instructor. Acts like plagiarism represent a serious violation of UT's Honor Code and standards of conduct:
 
