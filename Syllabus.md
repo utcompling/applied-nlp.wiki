@@ -35,8 +35,8 @@ The foremost goal of this course is to expose the student to the core techniques
 
 * regular expressions
 * vector space models
-* clustering (e.g. k-means)
-* classification (e.g. naive Bayes, perceptrons, and maximum entropy)
+* clustering
+* classification
 * n-gram language models
 * topic models
 * part-of-speech tagging
