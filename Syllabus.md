@@ -1,10 +1,10 @@
-* **Course**: _LIN386M  Applied Natural Language Processing_
+* **Course**: _LIN386M/CS395T Applied Natural Language Processing_
 * **Semester**: _Spring 2013_
 
 ### Instructor Contact Information
 * Jason Baldridge
 * office hours:  TBA
-* office: CLA
+* office: CLA 4.438
 * email: jasonbaldridge@gmail.com
 
 ### Prerequisites
@@ -25,7 +25,7 @@ Additional required readings will be made available for download from the schedu
 
 There will be no midterm or final exam.
 
-There will be XYZ homework assignments. Assignments will be updated on the assignments page. A tentative schedule for the entire semester is posted on the schedule page. Readings and exercises may change up one week in advance of their due dates.
+There will be 6 homework assignments and a course project. Assignments will be posted as the semester progresses. A tentative [[schedule]] for the entire semester is posted on the schedule page. Readings and exercises may change up to one week in advance of their due dates.
 
 ### Goals and Overview
 
@@ -52,7 +52,13 @@ We will show, on a few chosen topics, how natural language processing builds on 
 * sentiment analysis
 * geolocation
 
-Students will learn to write non-trivial programs for natural language processing that take advantage of existing open source toolkits.
+Students will learn to write non-trivial programs for natural language processing that take advantage of existing open source toolkits. The course will involve significant guidance and instruction in to software engineering practices and principles, including:
+
+* functional programming
+* distributed version control systems (git)
+* build systems 
+* unit testing
+* distributed computing (Hadoop)
 
 The course will help prepare students both for jobs in the industry and for doing original research that involves natural language processing.
 
