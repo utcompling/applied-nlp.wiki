@@ -1,5 +1,5 @@
 ### Notes:
-* Unless otherwise indicated, written portions of assignments are due at the start of class (1:00pm) on their due date and digital submissions (e.g. code, PDFs) are due by 12:00pm on Blackboard (so that students show up to class on time).
+* Assignment submissions are due by 1pm on the Friday of the week indicated. (They will also be clearly indicated in each homework description.)
 * The schedule is subject to change, as the semester progresses, however any changes will be made at least one week in advance of the dates affected.
 
 ***
@@ -8,7 +8,7 @@
 * Topics
   * NLP Overview
   * Scala Overview
-* Tutorials
+* Readings
 
 ### Week 2. January 21
 * Topics
@@ -20,7 +20,7 @@
 * Topics
   * Authorship attribution
   * Vector-space models and computing similarity
-* Due. TSHRDLU, step 1
+* Due. Project: step 1
 
 ### Week 4. February 4
 * Topics
@@ -32,7 +32,7 @@
   * Classification
   * Evaluation
   * Visualization
-* Due. TSHRDLU, step 1
+* Due. Project: step 2
 
 ### Week 6. February 18
 * Topics
@@ -43,7 +43,7 @@
 ### Week 7. February 25
 * Topics
   * Topic models
-* Due. TSHRDLU, step 2
+* Due. Project: step 3
 
 ### Week 8. March 4
 * Topics
@@ -57,38 +57,38 @@ Spring Break. March 11-16
 * Topics
   * PageRank
   * Label propagation
-* Due. TSHRDLU, step 3
+* Due. Project: step 4
 
 ### Week 10. March 25
 * Topics
-  * Text analysis pipelines, UIMA
+  * Text analysis pipelines
   * Hadoop
 * Due. Homework 5: Sentiment analysis
 
 ### Week 11. April 1
 * Topics
-  * Geolocation
+  * Hadoop
   * Visualization
-* Due. TSHRDLU, step 4
+* Due. Project: step 5
 
 ### Week 12. April 8
 * Topics
+  * Geolocation
+* Due. Homework 6: Scaling, visualization
 
 ### Week 13. April 15
 * Topics
   * Streaming data
-* Due. Homework 6: Scaling, visualization
+* Due. Project: step 6
 
 ### Week 14. April 22
 * Topics
   * Parsing
-  * Hadoop
-* Due. TSHRDLU, step 5
 
 ### Week 15. April 29
 * Topics
-  * TSHRDLU demos
+  * Project demos
   * Wrap-up
 
 ### Finals week
-* Due. TSHRDLU code and write-up
+* Due. Project code and write-up

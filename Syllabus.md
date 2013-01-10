@@ -37,29 +37,37 @@ The foremost goal of this course is to expose the student to the core techniques
 * vector space models
 * clustering
 * classification
+* deduplication
 * n-gram language models
 * topic models
 * part-of-speech tagging
 * named entity recognition
+* label propagation
+* dependency parsing
 
 We will show, on a few chosen topics, how natural language processing builds on and uses the fundamental data structures and algorithms presented in this course. In particular, we will discuss:
 
 * authorship attribution
+* language identification
 * sentiment analysis
-* information extraction
 * geolocation
 
 Students will learn to write non-trivial programs for natural language processing that take advantage of existing open source toolkits.
 
 The course will help prepare students both for jobs in the industry and for doing original research that involves natural language processing.
 
-See the course schedule for details.
+See the course [[schedule]] for details.
 
-### Course Requirements
+### Course Grade
 
-The course grade is based on N assignments and an ongoing course project that involves building an automated Twitter user that employs natural language processing to inform its actions.
+Project (45%): There will be a group project (2-3 students) that involves building an automated Twitter user that employs natural language processing to inform its actions. There are five stages to this project throughout the semester, plus a demo and a final write-up.
+  * Stages 1-6 (20%): These are initial stages that will incrementally build up capabilities for clustering, classifying, and filtering tweets that will build toward the capabilities needed for the final project. I will drop your lowest grade, so each stage counts for 4% of your course grade.
+  * Demo (5%): In the last week of class, each group will present a demo of their project. This will include a discussion of the choices and resources that were used.
+  * Final implementation and write-up (20%): Every group's code will be developed as an open Github repository that forks the [tshrdlu](https://github.com/utcompling/tshrdlu) repository. The write-up will be done as a wiki
 
-Attendance is required since there will be many in class exercises and discussions.
+Class assignments (50%): There will be six assignments, but I will drop your lowest grade and take the average of five assignment grades. Each assignment grade is worth 10% of your course grade.
+
+Class participation (5%): Showing up for class, demonstrating preparedness (i.e., doing the readings), and contributing to class discussions. Attendance is required since there will be many in-class exercises and discussions.
 
 ### Extension Policy
 
