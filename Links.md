@@ -22,24 +22,24 @@
 
 ## Scala tutorials
 * My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
-  1. The Scala REPL, expressions, variables, basic types, simple functions, saving and running programs, comments
-  2. Tuples, Lists, methods on Lists and Strings
-  3. Conditional execution with if-else blocks and matching
-  4. Iterating, mapping, filtering and counting
-  5. Regular expressions and matching with them
-  6. Regular expression matching and substitution with the Regex API
-  7. Maps, Sets, groupBy, Options, flatten, flatMap
-  8. Word counting, scala.io.Source, file access, flatMap, mutable Maps
-  9. Objects, classes, inheritance, traits, Lists with multiple related types, apply
-  10. Scripting, compiling, main methods, return values of functions
-  11. SBT, scalabha, packages, build systems
-  12. Code blocks, coding style, closures, Scala documentation project.
-  13. Variations for computing results from sequences in Scala
-  14. Student questions about Scala, Part 1
-  15. Student questions about Scala, Part 2
-  16. Incorporating and using OpenNLP in Scalabha’s SBT build system
-  17. Basic XML processing with Scala
-  18. Processing JSON in Scala using Jerkson
+  1. [The Scala REPL, expressions, variables, basic types, simple functions, saving and running programs, comments.](http://bcomposes.wordpress.com/2011/08/22/first-steps-in-scala-for-first-time-programmers-part-1/)
+  2. [Tuples, Lists, methods on Lists and Strings](http://bcomposes.wordpress.com/2011/08/24/first-steps-in-scala-for-beginning-programmers-part-2/)
+  3. [Conditional execution with if-else blocks and matching](http://bcomposes.wordpress.com/2011/08/26/first-steps-in-scala-for-beginning-programmers-part-3/)
+  4. [Iterating, mapping, filtering and counting](http://bcomposes.wordpress.com/2011/08/30/first-steps-in-scala-for-beginning-programmers-part-4/)
+  5. [Regular expressions and matching with them](https://bcomposes.wordpress.com/2011/09/04/first-steps-in-scala-for-beginning-programmers-part-5/)
+  6. [Regular expression matching and substitution with the Regex API](http://bcomposes.wordpress.com/2011/09/06/first-steps-in-scala-for-beginning-programmers-part-6/)
+  7. [Maps, Sets, groupBy, Options, flatten, flatMap](http://bcomposes.wordpress.com/2011/09/12/first-steps-in-scala-for-beginning-programmers-part-7/)
+  8. [Word counting, scala.io.Source, file access, flatMap, mutable Maps](http://bcomposes.wordpress.com/2011/09/19/first-steps-in-scala-for-beginning-programmers-part-8/)
+  9. [Objects, classes, inheritance, traits, Lists with multiple related types, apply](http://bcomposes.wordpress.com/2011/10/24/first-steps-in-scala-for-beginning-programmers-part-9/)
+  10. [Scripting, compiling, main methods, return values of functions](http://bcomposes.wordpress.com/2011/10/25/first-steps-in-scala-for-beginning-programmers-part-10/)
+  11. [SBT, scalabha, packages, build systems](http://bcomposes.wordpress.com/2011/10/26/first-steps-in-scala-for-beginning-programmers-part-11/)
+  12. [Code blocks, coding style, closures, Scala documentation project.](http://bcomposes.wordpress.com/2011/11/14/first-steps-in-scala-for-beginning-programmers-part-12/)
+  13. [Variations for computing results from sequences in Scala](http://bcomposes.wordpress.com/2012/02/14/variations-for-computing-results-from-sequences-in-scala/)
+  14. [Student questions about Scala, Part 1](http://bcomposes.wordpress.com/2012/02/23/student-questions-about-scala-part-1/)
+  15. [Student questions about Scala, Part 2](http://bcomposes.wordpress.com/2012/03/01/student-questions-about-scala-part-2/)
+  16. [Incorporating and using OpenNLP in Scalabha’s SBT build system](http://bcomposes.wordpress.com/2012/04/10/incorporating-and-using-opennlp-in-scalabhas-sbt-build-system/)
+  17. [Basic XML processing with Scala](http://bcomposes.wordpress.com/2012/05/04/basic-xml-processing-with-scala/)
+  18. [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
 * SimpleScala: tutorial and online REPL for beginning programmers
 * Kojo: a learning environment that includes an interactive Scala tutorial (which was adapted from SimplyScala)
 * Scala School: Resources created by Twitter for training programmers new to Scala. 
