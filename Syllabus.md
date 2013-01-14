@@ -42,6 +42,7 @@ The foremost goal of this course is to expose the student to the core techniques
 * topic models
 * part-of-speech tagging
 * named entity recognition
+* PageRank
 * label propagation
 * dependency parsing
 
@@ -49,7 +50,10 @@ We will show, on a few chosen topics, how natural language processing builds on 
 
 * authorship attribution
 * language identification
+* spam detection
 * sentiment analysis
+* influence
+* information extraction
 * geolocation
 
 Students will learn to write non-trivial programs for natural language processing that take advantage of existing open source toolkits. The course will involve significant guidance and instruction in to software engineering practices and principles, including:
@@ -66,14 +70,28 @@ See the course [[schedule]] for details.
 
 ### Course Grade
 
-Project (45%): There will be a group project (2-3 students) that involves building an automated Twitter user that employs natural language processing to inform its actions. There are five stages to this project throughout the semester, plus a demo and a final write-up.
+There are several components to the class grade.
+
+* Project (45%): There will be a group project (2-3 students) that involves building an automated Twitter user that employs natural language processing to inform its actions. There are five stages to this project throughout the semester, plus a demo and a final write-up.
   * Stages 1-6 (20%): These are initial stages that will incrementally build up capabilities for clustering, classifying, and filtering tweets that will build toward the capabilities needed for the final project. I will drop your lowest grade, so each stage counts for 4% of your course grade.
   * Demo (5%): In the last week of class, each group will present a demo of their project. This will include a discussion of the choices and resources that were used.
   * Final implementation and write-up (20%): Every group's code will be developed as an open Github repository that forks the [tshrdlu](https://github.com/utcompling/tshrdlu) repository. The write-up will be done as a wiki
 
-Class assignments (50%): There will be six assignments, but I will drop your lowest grade and take the average of five assignment grades. Each assignment grade is worth 10% of your course grade.
+* Class assignments (50%): There will be six assignments, but I will drop your lowest grade and take the average of five assignment grades. Each assignment grade is worth 10% of your course grade.
 
-Class participation (5%): Showing up for class, demonstrating preparedness (i.e., doing the readings), and contributing to class discussions. Attendance is required since there will be many in-class exercises and discussions.
+* Class participation (5%): Showing up for class, demonstrating preparedness (i.e., doing the readings), and contributing to class discussions. Attendance is required since there will be many in-class exercises and discussions.
+
+Grading scale for homeworks and project stages 1-6: I will not be able to give detailed feedback on these. Instead, I will check them using automated scripts, reading your written answers and inspecting key portions of the code. Based on that, you will receive a grade based on the following.
+
+* Score = 100: impressive mastery (i.e., you went above and beyond what was asked for in the assignment).
+* Score = 95: satisfactory completion (i.e., everything or nearly everything was correct).
+* Score = 85: adequate completion (i.e., most of the answers were correct, but there were some missing or incorrect answers).
+* Score = 75: significant deficiencies (i.e., you missed some portions of the assignment and/or many of the answers were incorrect.
+* Score = 65: serious deficiencies (i.e., you missed significant portions of the assignment or a significant number of the answers were incorrect.
+* Score = 0: no credit (e.g., you failed to turn in the assignment).
+
+The demo and final project implementation+write-up will be based on grading rubrics that will be made available to you before the due dates.
+
 
 ### Extension Policy
 
@@ -81,7 +99,7 @@ Homework must be turned in on the due date in order to receive credit. Late home
 
 ### Academic Honor Code
 
-You are encouraged to discuss assignments with classmates, but all written submission must reflect your own, original work. If in doubt, ask the instructor. Acts like plagiarism represent a serious violation of UT's Honor Code and standards of conduct:
+You are encouraged to discuss assignments with classmates, but all written submissions must reflect your own, original work. If in doubt, ask the instructor. Acts like plagiarism represent a serious violation of UT's Honor Code and standards of conduct:
 
     http://deanofstudents.utexas.edu/sjs/scholdis_plagiarism.php
     http://deanofstudents.utexas.edu/sjs/conduct.php

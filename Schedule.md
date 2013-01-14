@@ -8,7 +8,6 @@
 * Topics
   * NLP Overview
   * Scala Overview
-  * Regular expressions
 * Readings (1/16)
   * [The Scala REPL, expressions, variables, basic types, simple functions, saving and running programs, comments.](http://bcomposes.wordpress.com/2011/08/22/first-steps-in-scala-for-first-time-programmers-part-1/)
   * [Tuples, Lists, methods on Lists and Strings](http://bcomposes.wordpress.com/2011/08/24/first-steps-in-scala-for-beginning-programmers-part-2/)
@@ -16,28 +15,33 @@
   * [Iterating, mapping, filtering and counting](http://bcomposes.wordpress.com/2011/08/30/first-steps-in-scala-for-beginning-programmers-part-4/)
 
 ### Week 2. January 21
+
+**NOTE**: No class on Monday, January 21 (Martin Luther King, Jr. Day)
+
 * Topics
-  * Authorship attribution
+  * Regular expressions
   * Scala: functional programming
-* Readings (1/21)
+* Readings (1/23)
   * [Regular expressions and matching with them](https://bcomposes.wordpress.com/2011/09/04/first-steps-in-scala-for-beginning-programmers-part-5/)
   * [Regular expression matching and substitution with the Regex API](http://bcomposes.wordpress.com/2011/09/06/first-steps-in-scala-for-beginning-programmers-part-6/)
   * [Maps, Sets, groupBy, Options, flatten, flatMap](http://bcomposes.wordpress.com/2011/09/12/first-steps-in-scala-for-beginning-programmers-part-7/)
-  * [Word counting, scala.io.Source, file access, flatMap, mutable Maps](http://bcomposes.wordpress.com/2011/09/19/first-steps-in-scala-for-beginning-programmers-part-8/)
-* Readings (1/23)
-  * [Code blocks, coding style, closures, Scala documentation project.](http://bcomposes.wordpress.com/2011/11/14/first-steps-in-scala-for-beginning-programmers-part-12/)
+  * [Word counting, scala.io.Source, file access, flatMap, mutable Maps](http://bcomposes.wordpress.  * [Code blocks, coding style, closures, Scala documentation project.](http://bcomposes.wordpress.com/2011/11/14/first-steps-in-scala-for-beginning-programmers-part-12/)
+com/2011/09/19/first-steps-in-scala-for-beginning-programmers-part-8/)
+
+* Due. [Homework1]: Scala
+
+### Week 3. January 28
+* Topics
+  * Authorship attribution
+  * Vector-space models and computing similarity
+  * Scala: object-oriented programming
+  * Build systems
+* Readings (1/28)
   * [Variations for computing results from sequences in Scala](http://bcomposes.wordpress.com/2012/02/14/variations-for-computing-results-from-sequences-in-scala/)
   * [Student questions about Scala, Part 1](http://bcomposes.wordpress.com/2012/02/23/student-questions-about-scala-part-1/)
   * [Student questions about Scala, Part 2](http://bcomposes.wordpress.com/2012/03/01/student-questions-about-scala-part-2/)
 
-* Due. Homework 1: Scala
-
-### Week 3. January 28
-* Topics
-  * Vector-space models and computing similarity
-  * Scala: object-oriented programming
-  * Build systems
-* Readings
+* Readings (1/30)
   * [Objects, classes, inheritance, traits, Lists with multiple related types, apply](http://bcomposes.wordpress.com/2011/10/24/first-steps-in-scala-for-beginning-programmers-part-9/)
   * [Scripting, compiling, main methods, return values of functions](http://bcomposes.wordpress.com/2011/10/25/first-steps-in-scala-for-beginning-programmers-part-10/)
   * [SBT, scalabha, packages, build systems](http://bcomposes.wordpress.com/2011/10/26/first-steps-in-scala-for-beginning-programmers-part-11/)
