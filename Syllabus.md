@@ -2,14 +2,14 @@
 * **Semester**: _Spring 2013_
 
 ### Instructor Contact Information
-* Jason Baldridge
-* office hours:  TBA
+* [Jason Baldridge](www.jasonbaldridge.com)
+* office hours:  Mon 11:45-12:45, Thur 9:30-11:30
 * office: CLA 4.438
-* email: jasonbaldridge@gmail.com
+* email: jbaldrid@mail.utexas.edu
 
 ### Prerequisites
 
-Graduate standing.
+Graduate standing. Students should have significant previous programming experience and they should have taken Introduction to Computational Linguistics, Applied Text Analysis, Natural Language Processing, Information Retrieval, Machine Learning or relevant computer science courses. Discuss your situation with the instructor if you think you might not fulfill these prerequisites.
 
 ### Syllabus and Text
 
@@ -25,13 +25,13 @@ Additional required readings will be made available for download from the schedu
 
 There will be no midterm or final exam.
 
-There will be 6 homework assignments and a course project. Assignments will be posted as the semester progresses. A tentative [[schedule]] for the entire semester is posted on the schedule page. Readings and exercises may change up to one week in advance of their due dates.
+There will be 6 homework assignments and a multi-phase course project. Assignments will be posted as the semester progresses. A tentative [[schedule]] for the entire semester is posted on the schedule page. Readings and exercises may change up to one week in advance of their due dates.
 
 ### Goals and Overview
 
 Natural language processing is an applied arm of the field of computational linguistics, which has experienced significant growth in the last two decades. Some of the most important factors behind this include the use of machine learning techniques, the availability of large (sometimes annotated) corpora (including the web itself), and the availability of relatively cheap and powerful computers. Together, these factors have played a major part in making computational linguistics very relevant in applied settings. In industry, the use of natural language processing techniques is often referred to as text analytics.
 
-The foremost goal of this course is to expose the student to the core techniques and applications of natural language processing. By the end, students will understand the motivations for and capabilities of several core natural language processing and machine learning algorithms and techniques used in text analysis, including:
+The foremost goal of this course is to provide practical exposure to the core techniques and applications of natural language processing. By the end, students will understand the motivations for and capabilities of several core natural language processing and machine learning algorithms and techniques used in text analysis, including:
 
 * regular expressions
 * vector space models

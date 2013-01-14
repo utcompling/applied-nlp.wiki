@@ -1,6 +1,6 @@
-### Scala programming
+## Scala programming
 
-**DUE**: January , 2013 by 1pm
+**DUE**: January 25, 2013 by 1pm
 
 ### Preamble
 
@@ -39,6 +39,8 @@ NOTE: If you do not submit things in this way, I'll ask you to resubmit and take
 *Tip*: Make sure your programs run as requested in each problem and that the output is consistent with the example output I give. This makes it much easier for me to check whether your solution is correct based on the output. Keep in mind that I will be providing new, novel inputs to your programs and these should be handled correctly.
 
 **IMPORTANT**: REMEMBER THAT YOU CANNOT USE `var` VARIABLES FOR ANY OF THESE PROBLEMS! This will force you to quickly pick up several key concepts for functional programming in Scala. I will check your solutions for the use of `var`and knock one letter grade off if any are present in any solution.
+
+***
 
 #### 1. Working with variables.
 
