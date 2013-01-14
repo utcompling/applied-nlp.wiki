@@ -1,5 +1,6 @@
 * **Course**: _LIN386M/CS395T Applied Natural Language Processing_
 * **Semester**: _Spring 2013_
+* **Location**: GAR 1.134 
 
 ### Instructor Contact Information
 * [Jason Baldridge](www.jasonbaldridge.com)
