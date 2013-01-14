@@ -79,7 +79,7 @@ See the course [[schedule]] for details.
 
 There are several components to the class grade.
 
-* Project (45%): There will be a group project (2-3 students) that involves building an automated Twitter user that employs natural language processing to inform its actions. There are five stages to this project throughout the semester, plus a demo and a final write-up.
+* Project (45%): There will be a group project (2-3 students) that involves building an automated Twitter user that employs natural language processing to inform its actions. There are six stages to this project throughout the semester, plus a demo and a final write-up.
   * Stages 1-6 (20%): These are initial stages that will incrementally build up capabilities for clustering, classifying, and filtering tweets that will build toward the capabilities needed for the final project. I will drop your lowest grade, so each stage counts for 4% of your course grade.
   * Demo (5%): In the last week of class, each group will present a demo of their project. This will include a discussion of the choices and resources that were used.
   * Final implementation and write-up (20%): Every group's code will be developed as an open Github repository that forks the [tshrdlu](https://github.com/utcompling/tshrdlu) repository. The write-up will be done as a wiki
