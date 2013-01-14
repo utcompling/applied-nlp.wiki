@@ -1,11 +1,11 @@
 * **Course**: _LIN386M/CS395T Applied Natural Language Processing_
 * **Semester**: _Spring 2013_
-* **Location**: GAR 1.134 
+* **Location**: [GAR](http://www.utexas.edu/maps/main/buildings/gar.html) 1.134 
 
 ### Instructor Contact Information
 * [Jason Baldridge](www.jasonbaldridge.com)
 * office hours:  Mon 11:45-12:45, Thur 9:30-11:30
-* office: CLA 4.438
+* office: CLA 4.738
 * email: jbaldrid@mail.utexas.edu
 
 ### Prerequisites
@@ -19,6 +19,12 @@ This page serves as the syllabus for this course.
 There is no required course text book. Readings will primarily come from online sources, including tutorials.  Students are encouraged to obtain a copy of the following standard natural language processing book:
 
 > Jurafsky, D. and J. H. Martin, Speech and language processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition (2nd Edition). Prentice-Hall, 2008. 
+
+For Scala programming, students are encouraged to get the following book:
+
+> Horstmann, Cay. [Scala for the Impatient](http://www.horstmann.com/scala/index.html).
+
+You can get [a free PDF of the first eight chapters](http://typesafe.com/resources/book/scala-for-the-impatient) from Typesafe.
 
 Additional required readings will be made available for download from the schedule page of the course website.
 
