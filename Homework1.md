@@ -186,11 +186,11 @@ See the example output for guidance on formatting, which is similar to (a).
 Example output.
 
 ```
-$ scala lengthSort.scala "Introduction to Computational Linguistics introduces the most important data structures and algorithmic techniques underlying computational linguistics"
+ scala lengthSort.scala "Were you thinking that those were the words, those upright lines? those curves, angles, dots? No, those are not the words, the substantial words are in the ground and sea..."
 
-Sorted: to:2 and:3 the:3 data:4 most:4 important:9 introduces:10 structures:10 techniques:10 underlying:10 Linguistics:11 algorithmic:11 linguistics:11 Introduction:12 Computational:13 computational:13
+Sorted: in:2 No,:3 and:3 are:3 are:3 not:3 the:3 the:3 the:3 the:3 you:3 Were:4 that:4 were:4 dots?:5 those:5 those:5 those:5 those:5 words:5 ground:6 lines?:6 sea...:6 words,:6 words,:6 angles,:7 curves,:7 upright:7 thinking:8 substantial:11
 
-Remixed: to:2 and:3 the:3 underlying:10 techniques:10 structures:10 introduces:10 important:9 most:4 data:4 Linguistics:11 algorithmic:11 linguistics:11 Introduction:12 Computational:13 computational:13
+Remixed: in:2 No,:3 and:3 are:3 are:3 not:3 the:3 the:3 the:3 the:3 you:3 thinking:8 upright:7 curves,:7 angles,:7 words,:6 words,:6 sea...:6 lines?:6 ground:6 words:5 those:5 those:5 those:5 those:5 dots?:5 were:4 that:4 Were:4 substantial:11
 ```
 
 *Hint*: You’ll want to use pairs (`Tuple2`) for a number of reasons. One of the biggest advantages is that they sort first on the first element and then on the second element.
@@ -301,11 +301,13 @@ If you are given a Portuguese word that is not in the dictionary, it should "tra
 Here is an example call to `translate.scala` and the output it should produce for the given input.
 
 ```
-$ scala translate.scala por2eng.txt "a menina ouviu o cachorro ontem" "o cachorro viu o gato hoje"
+$ scala translate.scala por2eng.txt "a menina ouviu o cachorro ontem" "o cachorro viu o gato hoje" "a senhora viu um menino"
 Portuguese: a menina ouviu o cachorro ontem
 English:    the girl heard the dog yesterday
 
 Portuguese: o cachorro viu o gato hoje
 English:    the dog saw the cat today
-```
 
+Portuguese: a senhora viu um menino
+English:    the SENHORA saw UM MENINO 
+```
