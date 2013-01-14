@@ -30,7 +30,7 @@ You can now enter that directory and solve the homework problems by editing and 
 
 ### Submitting your solutions
 
-Your submission will be a zipped up file with your implementations for each problem in it. Submit it on Blackboard as <lastname>_<firstname>_hw1.tgz. 
+Your submission will be a zipped up file with your implementations for each problem in it. Submit it on Blackboard as \<lastname\>_\<firstname\>_hw1.tgz. 
 
 $ tar czf baldridge_jason.tgz baldridge_jason_hw1
 
@@ -82,7 +82,7 @@ $ scala calculator.scala 7 div 3
 7 div 3 = 2.3333333333333335
 ```
 
-*Hint*: you will need to convert the numerical arguments, which are `String`s, into `Int`s. Also, you’ll need to convert one of the integers in a division to `Double`.
+*Hint*: you will need to convert the numerical arguments, which are Strings, into `Int`s. Also, you’ll need to convert one of the integers in a division to `Double`.
 
 Look at the Scala stub program `calculator.scala`, using the comments as guidance.
 
@@ -173,7 +173,7 @@ For this problem, you need to process a string from the command line, and do som
 
 (a) Split the string from the command line (which you get `as args(0))` and sort it. The sorting order is first according to the length of each token and then alphabetically by the token (so "to" is before "and", which is before "the"). Print out the list in this sorted order as a single line, with each token converted to the format `word:length`, e.g. `the:3`. (See example output below.)
 
-*Tip*: The split method on `String`s returns an Array. Use `toList` on the Array to convert it to a List, e.g. `"a:b:c:d".split(":").toList`.
+*Tip*: The split method on Strings returns an Array. Use `toList` on the Array to convert it to a List, e.g. `"a:b:c:d".split(":").toList`.
 
 (b) Working from the sorted list you obtained in (a), now output the list using a similar format, but remix it so that you have:
 
@@ -211,7 +211,7 @@ For this problem, you will perform series of manipulations and operations on thi
 
 (a) In the passage, how many word tokens are there that end with the letters "ing"? (Note that we are looking for words ending in "ing", not just occurrences of the letter sequence "ing" anywhere in a word. You do not need to deal with punctuation. Just count only the words that actually end in "ing", ignoring those that end in "ing," or "ing.".) Print it out as specified in the output below.
 
-*Hint*: Use the `String` method `split` to split a string of text into individual words (and split on sequences of one or more whitespace characters), the `String` method `endsWith` to test whether a string ends with a particular substring, and the List method `count` to find how many words pass that test.
+*Hint*: Use the String method `split` to split a string of text into individual words (and split on sequences of one or more whitespace characters), the String method `endsWith` to test whether a string ends with a particular substring, and the List method `count` to find how many words pass that test.
 
 *Note*: The result of `split` is an Array, not a List. To get a List, call the method `toList`, e.g. `"a:b:c:d".split(":").toList`.
 
@@ -227,7 +227,7 @@ scala> foo.slice(2,5)
 res21: List[Int] = List(0, 32, 3)
 ```
 
-`String`s are also a List-like data structure (they are sequences of characters) and the `slice` method works for them too.
+Strings are also a List-like data structure (they are sequences of characters) and the `slice` method works for them too.
 
 (c ) A common item of interest when we get to language models is the bigram word probability of one word given that another precedes it, such as the probability of seeing the word "the" next given that you’ve just seen the word "at" in a sentence like "I’ll see you at … " This value is expressed as *P(the|at)*. At its most basic level, this is a simple thing to compute. Given a corpus of texts, the probability is calculated as:
 
