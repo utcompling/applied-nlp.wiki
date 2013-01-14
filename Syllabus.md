@@ -24,7 +24,7 @@ For Scala programming, students are encouraged to get the following book:
 
 > Horstmann, Cay. [Scala for the Impatient](http://www.horstmann.com/scala/index.html).
 
-You can get [a free PDF of the first eight chapters](http://typesafe.com/resources/book/scala-for-the-impatient) from Typesafe.
+You can get [a free PDF of the first nine chapters](http://typesafe.com/resources/book/scala-for-the-impatient) from Typesafe.
 
 Additional required readings will be made available for download from the schedule page of the course website.
 
