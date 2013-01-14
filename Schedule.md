@@ -28,7 +28,7 @@
   * [Word counting, scala.io.Source, file access, flatMap, mutable Maps](http://bcomposes.wordpress.  * [Code blocks, coding style, closures, Scala documentation project.](http://bcomposes.wordpress.com/2011/11/14/first-steps-in-scala-for-beginning-programmers-part-12/)
 com/2011/09/19/first-steps-in-scala-for-beginning-programmers-part-8/)
 
-* Due. [Homework1]: Scala
+* Due. [[Homework1]]: Scala
 
 ### Week 3. January 28
 * Topics
