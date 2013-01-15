@@ -40,11 +40,11 @@
   16. [Incorporating and using OpenNLP in Scalabha’s SBT build system](http://bcomposes.wordpress.com/2012/04/10/incorporating-and-using-opennlp-in-scalabhas-sbt-build-system/)
   17. [Basic XML processing with Scala](http://bcomposes.wordpress.com/2012/05/04/basic-xml-processing-with-scala/)
   18. [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
-* SimpleScala: tutorial and online REPL for beginning programmers
-* Kojo: a learning environment that includes an interactive Scala tutorial (which was adapted from SimplyScala)
-* Scala School: Resources created by Twitter for training programmers new to Scala. 
-* Stackoverflow Scala Tutorial: organized links to answers on Stackoverflow that cover many questions in Scala.
-    
+* [Scala School](http://twitter.github.com/scala_school/): Resources created by Twitter for training programmers new to Scala. 
+* [Stackoverflow Scala Tutorial](http://stackoverflow.com/tags/scala/info): organized links to answers on Stackoverflow that cover many questions in Scala.
+* [SimplyScala](http://www.simplyscala.com/): tutorial and online REPL for beginning programmers
+* [Kojo](http://www.kogics.net/sf:kojo): a learning environment that includes an interactive Scala tutorial (which was adapted from SimplyScala)
+
 
 ## Applications and Toolkits
 
