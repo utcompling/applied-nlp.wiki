@@ -6,19 +6,19 @@
 * Bird, Klein and Loper, [Natural Language Processing with Python](http://nltk.org/book/)
 
 ### Machine Learning
-* Bishop, Pattern Recognition and Machine Learning
-* Murphy, Machine Learning
+* Bishop, [Pattern Recognition and Machine Learning](http://research.microsoft.com/en-us/um/people/cmbishop/prml/)
+* Murphy, [Machine Learning: A Probabilistic Perspective](http://www.cs.ubc.ca/~murphyk/MLbook/index.html)
 
 ### Scala
-* Horstmann, Scala for the Impatient. (Free PDF of the first nine chapters is available for free from Typesafe)
-* Odersky et al, Programming in Scala (2nd edition) is excellent, though assumes one knows Java already. (Odersky is the creator of the Scala language.)
-* Wampler and Payne, Programming Scala is available for free online.
-* Pollack, Beginning Scala
-* For other options, see this list of books for learning Scala.
+* Horstmann, [Scala for the Impatient](http://horstmann.com/scala/). Excellent for diving quickly into Scala.
+* Odersky et al, [Programming in Scala (2nd edition)](http://www.artima.com/shop/programming_in_scala_2ed). Excellent and authorative (Odersky is the creator of the Scala language).
+* Wampler and Payne, [Programming Scala](http://ofps.oreilly.com/titles/9780596155957/).
+* Pollack, [Beginning Scala](http://www.apress.com/9781430219897/)
+* For other options, see [this list of books for learning Scala](http://www.scala-lang.org/node/959).
 
 ### Other 
-* White, Hadoop: The Definitive Guide
-* Manning et al, Introduction to Information Retrieval
+* White, [Hadoop: The Definitive Guide](http://hadoopbook.com/)
+* Manning et al, [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/)
 
 ## Scala tutorials
 * My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
@@ -48,10 +48,11 @@
 
 ## Applications and Toolkits
 
-**Note**: These lists are not meant to be exhaustive.
+**Note**: These lists are certainly not exhaustive. Suggestions for additions welcome!
 
 ### Natural language processing and machine learning
-  * [Chalk](https://github.com/jasonbaldridge/chalk): my evolving Scalafication of OpenNLP (see below)
+  * [Chalk](http://jasonbaldridge.github.com/chalk): my evolving Scalafication of OpenNLP (see below)
+  * [Nak](http://jasonbaldridge.github.com/nak/): a Java/Scala machine learning toolkit (forked from OpenNLP and used by Chalk)
   * [OpenNLP](http://opennlp.apache.org): a Java toolkit for NLP 
   * [Breeze](https://github.com/scalanlp/breeze): a Scala toolkit for NLP and learning
   * [Mallet](http://mallet.cs.umass.edu/): a Java toolkit for NLP that includes many classifiers and topic modeling
