@@ -16,6 +16,9 @@
 * Pollack, [Beginning Scala](http://www.apress.com/9781430219897/)
 * For other options, see [this list of books for learning Scala](http://www.scala-lang.org/node/959).
 
+### Visualization
+* Tufte, [The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)
+
 ### Other 
 * White, [Hadoop: The Definitive Guide](http://hadoopbook.com/)
 * Manning et al, [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/)
