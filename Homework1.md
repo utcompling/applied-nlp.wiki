@@ -20,7 +20,7 @@ If any of the instructions don’t make sense to you, please get in touch with t
 
 Your starting point is a set of stub programs that are available in the course github repository. Since this is the first homework, you'll need to start by obtaining a GitHub account (if you don't already have one) and cloning the repository.
 
-$ git clone git@github.com:utcompling/applied-nlp.git
+$ git clone git://github.com/utcompling/applied-nlp.git
 
 This will give you a directory called applied-nlp, and the stub programs for this first homework are in the sub-directory applied-nlp/homework/hw1. These are incomplete implementations that handle a few things for you, and have comments embedded in them to help you solve the problems.
 
