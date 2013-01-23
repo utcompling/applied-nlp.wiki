@@ -32,9 +32,11 @@ You can now enter that directory and solve the homework problems by editing and 
 
 Your submission will be a zipped up file with your implementations for each problem in it. Submit it on Blackboard as \<lastname\>_\<firstname\>_hw1.tgz. 
 
-$ tar czf baldridge_jason.tgz baldridge_jason_hw1
+```
+$ tar czf baldridge_jason_hw1.tgz baldridge_jason_hw1
+```
 
-NOTE: If you do not submit things in this way, I'll ask you to resubmit and take one full grade off (e.g. an A becomes a B). (It may seem like a little thing, but having solutions submitted in this way saves me a lot of time because I use automatic scripts that check the correctness of your code, and it requires having things structured this way.)
+**NOTE**: If you do not submit things in this way, I'll ask you to resubmit and take one full grade off (e.g. an A becomes a B). (It may seem like a little thing, but having solutions submitted in this way saves me a lot of time because I use automatic scripts that check the correctness of your code, and it requires having things structured this way.) You can check that your solutions will work by running the script `commands.sh` in [the check-hw1 directory](https://github.com/utcompling/applied-nlp/tree/master/homework/check-hw1).
 
 *Tip*: Make sure your programs run as requested in each problem and that the output is consistent with the example output I give. This makes it much easier for me to check whether your solution is correct based on the output. Keep in mind that I will be providing new, novel inputs to your programs and these should be handled correctly.
 
