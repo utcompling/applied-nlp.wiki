@@ -61,3 +61,15 @@
   * [Mallet](http://mallet.cs.umass.edu/): a Java toolkit for NLP that includes many classifiers and topic modeling
   * [Junto](https://github.com/parthatalukdar/junto): a Java/Scala toolkit for label propagation
 
+## Other useful and relevant software
+  * [Hadoop](http://hadoop.apache.org/): Open source MapReduce implementation and related tools.
+  * [Scoobi](http://nicta.github.com/scoobi/): Scala wrapper to Hadoop.
+  * [Spark](http://spark-project.org/): Scala system for distributed computation (similar to Hadoop, but better for iterative algorithms)
+  * [Storm](http://storm-project.net/): Real-time scalable, distributed processing system. 
+  * [Akka](http://akka.io/): Java/Scala system for concurrent, distributed computing.
+
+## Interesting and relevant programming blog posts
+  * [Implementing real-time trending topics in Storm](http://www.michael-noll.com/blog/2013/01/18/implementing-real-time-trending-topics-in-storm/)
+
+## Interesting and relevant media
+  * [Twitter Bots Fight It Out to See Who’s the Most Human](http://www.wired.com/wiredenterprise/2012/11/twitterbots/)
