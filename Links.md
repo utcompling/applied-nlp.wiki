@@ -73,3 +73,4 @@
 
 ## Interesting and relevant media
   * [Twitter Bots Fight It Out to See Who’s the Most Human](http://www.wired.com/wiredenterprise/2012/11/twitterbots/)
+  * [How Twitter Gets In The Way Of Knowledge](http://www.buzzfeed.com/nostrich/how-twitter-gets-in-the-way-of-research)
