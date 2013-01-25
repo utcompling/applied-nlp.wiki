@@ -44,7 +44,7 @@ As part of setting up the account, follow the [@appliednlp](https://twitter.com/
 
 I've posted a simple walk-through for using the Twitter streaming API. 
 
-  * 
+  * http://bcomposes.wordpress.com/2013/01/25/a-walk-through-for-the-twitter-streaming-api/
 
 Read it and run the commands for yourself using the account you created above.
 
