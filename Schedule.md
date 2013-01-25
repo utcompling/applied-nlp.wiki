@@ -25,8 +25,8 @@
   * [Regular expressions and matching with them](https://bcomposes.wordpress.com/2011/09/04/first-steps-in-scala-for-beginning-programmers-part-5/)
   * [Regular expression matching and substitution with the Regex API](http://bcomposes.wordpress.com/2011/09/06/first-steps-in-scala-for-beginning-programmers-part-6/)
   * [Maps, Sets, groupBy, Options, flatten, flatMap](http://bcomposes.wordpress.com/2011/09/12/first-steps-in-scala-for-beginning-programmers-part-7/)
-  * [Word counting, scala.io.Source, file access, flatMap, mutable Maps](http://bcomposes.wordpress.  * [Code blocks, coding style, closures, Scala documentation project.](http://bcomposes.wordpress.com/2011/11/14/first-steps-in-scala-for-beginning-programmers-part-12/)
-com/2011/09/19/first-steps-in-scala-for-beginning-programmers-part-8/)
+  * [Word counting, scala.io.Source, file access, flatMap, mutable Maps](http://bcomposes.wordpress.com/2011/09/19/first-steps-in-scala-for-beginning-programmers-part-8/)
+  * [Code blocks, coding style, closures, Scala documentation project.](http://bcomposes.wordpress.com/2011/11/14/first-steps-in-scala-for-beginning-programmers-part-12/)
 
 * Due. [[Homework1]]: Scala
 
