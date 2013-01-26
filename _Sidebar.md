@@ -2,5 +2,6 @@
 * [[Syllabus]]
 * [[Schedule]]
 * [[Assignments]]
+* [[Course Project]]
 * [[Exercises]]
 * [[Links]]
