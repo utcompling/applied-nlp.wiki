@@ -45,16 +45,20 @@
   * [Objects, classes, inheritance, traits, Lists with multiple related types, apply](http://bcomposes.wordpress.com/2011/10/24/first-steps-in-scala-for-beginning-programmers-part-9/)
   * [Scripting, compiling, main methods, return values of functions](http://bcomposes.wordpress.com/2011/10/25/first-steps-in-scala-for-beginning-programmers-part-10/)
   * [SBT, scalabha, packages, build systems](http://bcomposes.wordpress.com/2011/10/26/first-steps-in-scala-for-beginning-programmers-part-11/)
+  * [Manning et al, Chapter 6](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Section 6.3.
 
-* Due. Project: step 1
+* Due. Project: [Phase 1](https://github.com/utcompling/applied-nlp/wiki/Project1)
 
 ### Week 4. February 4
 * Topics
   * Clustering
   * Data formats (CSV, XML, JSON)
-* Readings
+* Readings (2/4)
   * [Basic XML processing with Scala](http://bcomposes.wordpress.com/2012/05/04/basic-xml-processing-with-scala/)
+  * [Manning et al, Chapter 16](http://nlp.stanford.edu/IR-book/pdf/16flat.pdf), Sections 16.1-16.4.
+* Readings (2/6)
   * [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
+  * [Manning et al, Chapter 17](http://nlp.stanford.edu/IR-book/pdf/17hier.pdf), Sections 17.1-17.4.
 * Due. Homework 2: Regular expressions
 
 ### Week 5. February 11
