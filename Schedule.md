@@ -33,6 +33,7 @@
 ### Week 3. January 28
 * Topics
   * Authorship attribution
+  * Spelling correction
   * Vector-space models and computing similarity
   * Scala: object-oriented programming
   * Build systems
