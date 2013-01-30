@@ -1,27 +1,38 @@
+**Note**: These lists and links are non-exhaustive. Feel free to suggest additions that you think should be here!
+
 ## Books
 
 ### Natural Language Processing
-* Jurafsky and Martin, [Speech and Language Processing](http://www.cs.colorado.edu/~martin/slp.html)
-* Manning and Schuetze, [Foundations of Statistical Natural Language Processing](http://www-nlp.stanford.edu/fsnlp/)
 * Bird, Klein and Loper, [Natural Language Processing with Python](http://nltk.org/book/)
+* Jurafsky and Martin, [Speech and Language Processing](http://www.cs.colorado.edu/~martin/slp.html)
+* Lin and Dyer, [Data-Intensive Text Processing with MapReduce](http://lintool.github.com/MapReduceAlgorithms/index.html)
+* Manning and Schuetze, [Foundations of Statistical Natural Language Processing](http://www-nlp.stanford.edu/fsnlp/)
+
+### Information Retrieval
+* Manning, Raghavan, and Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/) *Note*: Free PDF/HTML of book available on book website!
 
 ### Machine Learning
 * Bishop, [Pattern Recognition and Machine Learning](http://research.microsoft.com/en-us/um/people/cmbishop/prml/)
 * Murphy, [Machine Learning: A Probabilistic Perspective](http://www.cs.ubc.ca/~murphyk/MLbook/index.html)
 
-### Scala
+### Learning Scala
 * Horstmann, [Scala for the Impatient](http://horstmann.com/scala/). Excellent for diving quickly into Scala.
 * Odersky et al, [Programming in Scala (2nd edition)](http://www.artima.com/shop/programming_in_scala_2ed). Excellent and authorative (Odersky is the creator of the Scala language).
 * Wampler and Payne, [Programming Scala](http://ofps.oreilly.com/titles/9780596155957/).
 * Pollack, [Beginning Scala](http://www.apress.com/9781430219897/)
 * For other options, see [this list of books for learning Scala](http://www.scala-lang.org/node/959).
 
+### Advanced Scala
+* Chuisano and Bjarnason, [Functional Programming in Scala](http://www.manning.com/bjarnason/)
+* Seureth, [Scala in Depth](http://www.manning.com/suereth/)
+* Wyatt, [Akka Concurrency](http://www.artima.com/shop/akka_concurrency)
+
 ### Visualization
 * Tufte, [The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi)
 
 ### Other 
 * White, [Hadoop: The Definitive Guide](http://hadoopbook.com/)
-* Manning et al, [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/)
+* 
 
 ## Scala tutorials
 * My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
