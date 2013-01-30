@@ -32,7 +32,6 @@
 
 ### Other 
 * White, [Hadoop: The Definitive Guide](http://hadoopbook.com/)
-* 
 
 ## Scala tutorials
 * My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
