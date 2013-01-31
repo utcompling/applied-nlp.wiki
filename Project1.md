@@ -34,7 +34,7 @@ $ tar czf baldridge_jason_phase1.tgz baldridge_jason_phase1
 
 #### Create account
 
-Go to the Twitter signup page and get an account. Your account name should end in "-anlp", e.g. "jbaldrid-anlp" or "a1b2c3-anlp" etc. If you already have an account, you need to sign up with an email address that is different from the one use used for that account. Here's a cool trick if you use gmail: just add *+foo* to your email address and you have a unique email for Twitter that still goes to your usual gmail inbox. E.g. if your gmail address is *foobarbaz@gmail*, then sign up on Twitter with *foobarbaz+twitter1@gmail.com*. When we create Twitter accounts for bots in later project phases, you can use "twitter2", "twitter3", etc. (Or any naming scheme you like that establishes a unique email for each Twitter account.)
+Go to the Twitter signup page and get an account. Your account name should end in "_anlp", e.g. "jbaldrid_anlp" or "a1b2c3_anlp" etc. If you already have an account, you need to sign up with an email address that is different from the one use used for that account. Here's a cool trick if you use gmail: just add *+foo* to your email address and you have a unique email for Twitter that still goes to your usual gmail inbox. E.g. if your gmail address is *foobarbaz@gmail*, then sign up on Twitter with *foobarbaz+twitter1@gmail.com*. When we create Twitter accounts for bots in later project phases, you can use "twitter2", "twitter3", etc. (Or any naming scheme you like that establishes a unique email for each Twitter account.)
 
 As part of setting up the account, follow the [@appliednlp](https://twitter.com/appliednlp) account.
 
