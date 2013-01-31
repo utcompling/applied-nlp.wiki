@@ -287,6 +287,7 @@ text:
 ACCORDING to the formal division of the subject of these papers,
 announced in my first number, there would appear still to remain for
 discussion two points: "the analogy of the proposed government t
+```
 
 Note that in the actual output, the title for article 16 does not wrap to the next line (which could happen above if your browser window isn't wide enough), and yours also should not wrap.
 
