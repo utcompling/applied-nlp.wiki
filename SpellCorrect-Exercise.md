@@ -1,6 +1,5 @@
 ## Spelling Correction Exercise
 
-
 ### Step one: deriving a dictionary from data.
 
 Read the [blog post on using Unix for text processing](http://bcomposes.wordpress.com/2013/01/30/unix-pipelines-for-basic-spelling-error-detection/), and do the commands discussed there yourself. Keep the dictionary file that you extracted from MASC -- you'll use it for later steps.
