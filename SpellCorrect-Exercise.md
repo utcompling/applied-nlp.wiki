@@ -48,7 +48,7 @@ Build an inverted index using the vocabulary. This should be a `Map[String,Set[S
 
 You'll probably want to write a helper function that extracts character trigrams when given a word.
 
-### Step five: identifying candidates using a vector space of character ngrams
+### Step five: identifying all candidates in the inverted index
 
 In the part of the code that detects errors, compute the set of candidate words  by looking up all the trigrams for each word in the inverted index. Output five of these. Your output should look like the following.
 
