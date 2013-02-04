@@ -1,1 +1,1 @@
-TBA
+* [Spelling Correction Exercise](SpellCorrect-Exercise)
