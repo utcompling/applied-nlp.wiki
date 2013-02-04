@@ -62,3 +62,6 @@ ERROR: tonw
   Candidates: Teutondom belton metapeptone tokened atoningly histon toploftical Eciton toxolysis toxicosis
 ```
 
+### Step six: rank candidates using cosine similarity
+
+For each spelling error, compute the cosine between it and all the candidates returned from the inverted index. Then output the top 20 candidates based on the values obtained.
