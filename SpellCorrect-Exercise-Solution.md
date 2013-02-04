@@ -35,10 +35,10 @@ object SpellingCorrector {
       if (!vocab(token)) {
 	println("ERROR: " + token)
  
-	val typeNgrams = getNgramCounts(token)
+	val typoNgrams = getNgramCounts(token)
 
 	// Get all the candidates and output 10.
-	val candidates = typeNgrams.keys.flatMap(invertedIndex).toSeq
+	val candidates = typoNgrams.keys.flatMap(invertedIndex).toSeq
 	println("  Candidates: " + candidates.take(10).mkString(" "))
 
       }
