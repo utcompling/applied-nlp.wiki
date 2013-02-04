@@ -7,7 +7,7 @@ Read the [blog post on using Unix for text processing](http://bcomposes.wordpres
 
 ### Step two: detecting errors
 
-* Update your applied-nlp repository and then modify the `main` method of the SpellingCorrector object in the file `src/main/scala/appliednlp/spell/Spelling.scala` so that it takes two arguments, the first of which is a sentence that will be checked for spelling errors and the second of which is the location of a dictionary file. For every word that is not in the dictionary, it should output "ERROR: <word>".
+Update your applied-nlp repository and then modify the `main` method of the SpellingCorrector object in the file `src/main/scala/appliednlp/spell/Spelling.scala` so that it takes two arguments, the first of which is a sentence that will be checked for spelling errors and the second of which is the location of a dictionary file. For every word that is not in the dictionary, it should output "ERROR: <word>".
 
 Do your development by editing the file in your editor of choice and running commands in SBT, primarily by using `~compile` to get continuous compilation that runs every time you save a program file. 
 
