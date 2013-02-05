@@ -1,4 +1,4 @@
-Here is a solution that covers all the steps in [[SpellCheck-Exercise]].
+Here is a solution that covers all the steps in [[SpellCorrect-Exercise]].
 
 ```scala
 object SpellingCorrector {
