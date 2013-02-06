@@ -66,7 +66,6 @@
 * Topics
   * Classification
   * Evaluation
-  * Visualization
 * Readings (2/11)
   * [Manning et al, Chapter 13](http://nlp.stanford.edu/IR-book/pdf/13bayes.pdf), Sections 13.1,13.2,13.6
 * Readings (2/13)
