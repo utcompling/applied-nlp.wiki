@@ -19,7 +19,7 @@ ERROR: tonw
 [success] Total time: 14 s, completed Feb 4, 2013 4:20:29 PM
 ```
 
-### Refactor the code
+### Step two: Refactor the code
 
 The code is now become interesting enough that we can start to think about organizing it with some classes, traits, and objects. Add the following trait to your code:
 
@@ -40,7 +40,7 @@ Tip: the vector space candidate generator will need the inverted index, so you m
 My preference is for the last option: it keeps the code required for the vector space stuff in an object that is related to the class that uses it (thus not polluting the main method as the first option would), and it keeps the VectorSpaceCandidateGenerator class free of setup code (thus the code in the class definition is exclusively focused on what that class does, not how it is created).
 
 
-### Add edit distance candidates
+### Step three: Add edit distance candidates
 
 Another way to generate candidates is simple to take all strings that are a single edit from the typo and then filter them through the vocabulary. Peter Norvig wrote a very nice blog post about spelling correction with a beautifully concise way to do this: see [How to Write a Spelling Corrector](http://norvig.com/spell-correct.html). Read that post, and then add a new class EditDistanceCandidateGenerator that extends CandidateGenerator. In its constructor, it should take an argument `distance` that indicates how many edits to use in collecting candidates: either one or two. You could do this with an Int, but let's make it so that ONLY one OR two are possible values. We could do this with a Boolean, of course, but this is a good opportunity to learn about sealed traits, which are traits that have a fixed set of implementing classes or objects. 
 
@@ -74,7 +74,7 @@ ERROR: tonw
 [success] Total time: 16 s, completed Feb 6, 2013 12:17:51 PM
 ```
 
-### Generate API documentation
+### Step four: Generate API documentation
 
 One of the advantages of using a build system like SBT is that it is easy to produce browsable API documentation. On the SBT command line type `doc`, and then point a browser to the `target/api/index.html` file. E.g. for me it is:
 
@@ -105,7 +105,7 @@ trait CandidateGenerator {
 
 This is an easy way to document your code. You'll be thanked not only by anyone using your software, but also by your future self when you come back to it after a year.
 
-### Creating and using a unigram language model
+### Step five: Creating and using a unigram language model
 
 We have lots of candidates, but we want to pick the best one. As we discussed (and also discussed in Norvig's article), this involves two components: an error model P(typo|candidate) and a language model P(candidate). Let's first focus on the latter. To get a unigram language model, we simply need to read in a text file (the bigger the better) and count the number of tokens of each word type. The probability of a word is then its count divided by the number of tokens in the entire text. Let's use the `all-written.txt` file from the MASC corpus that I showed how to create in [the tutorial about Unix pipelines](http://bcomposes.wordpress.com/2013/01/30/unix-pipelines-for-basic-spelling-error-detection/). Put that file in the `/tmp` directory.
 
