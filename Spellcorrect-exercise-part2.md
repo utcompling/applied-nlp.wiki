@@ -19,4 +19,94 @@ ERROR: tonw
 [success] Total time: 14 s, completed Feb 4, 2013 4:20:29 PM
 ```
 
-MORE TO COME
+### Refactor the code
+
+The code is now become interesting enough that we can start to think about organizing it with some classes, traits, and objects. Add the following trait to your code:
+
+```scala
+trait CandidateGenerator {
+  def apply(typo: String): Set[String]
+}
+```
+
+Next, write a class VectorSpaceCandidateGenerator that extends CandidateGenerator. It must take an argument in the constructor that specifies how many candidates should be generated. Otherwise, it can take whichever arguments you feel are necessary in the constructor for it to do its job in the apply method. All the code you need for this is already done in the previous problem, so this is a matter of organization.
+
+Tip: the vector space candidate generator will need the inverted index, so you must do one of the following:
+
+* build it in the `main` method and pass it in as an argument
+* pass in the vocabulary to the constructor of VectorSpaceCandidateGenerator and build it in the body of the VectorSpaceCandidateGenerator class
+* create a companion object called VectorSpaceCandidateGenerator that has an apply method that gets the vocabulary as an argument and then builds up the inverted index and creates an instance of VectorSpaceCandidateGenerator directly
+
+My preference is for the last option: it keeps the code required for the vector space stuff in an object that is related to the class that uses it (thus not polluting the main method as the first option would), and it keeps the VectorSpaceCandidateGenerator class free of setup code (thus the code in the class definition is exclusively focused on what that class does, not how it is created).
+
+
+### Add edit distance candidates
+
+Another way to generate candidates is simple to take all strings that are a single edit from the typo and then filter them through the vocabulary. Peter Norvig wrote a very nice blog post about spelling correction with a beautifully concise way to do this: see [How to Write a Spelling Corrector](http://norvig.com/spell-correct.html). Read that post, and then add a new class EditDistanceCandidateGenerator that extends CandidateGenerator. In its constructor, it should take an argument `distance` that indicates how many edits to use in collecting candidates: either one or two. You could do this with an Int, but let's make it so that ONLY one OR two are possible values. We could do this with a Boolean, of course, but this is a good opportunity to learn about sealed traits, which are traits that have a fixed set of implementing classes or objects. 
+
+```scala
+sealed trait NumEdits
+object OneEdit extends NumEdits
+object TwoEdits extends NumEdits
+```
+
+There are now two *objects* (note that they are not classes) that can be used where a NumEdits argument is required. That means that in the `apply` method for the EditDistanceCandidateGenerator class, you can match on the `distance` argument and then do the right thing.
+
+**Hint**: To get all the alphabetic characters easily, try `'A' to 'Z'` and `'a' to 'z'` in the REPL.
+
+**Note**: You are welcome to look at and adapt [the Scala implementation of Norvig's spelling corrector](http://theyougen.blogspot.com/2009/12/peter-norvigs-spelling-corrector-in.html) (just the portion of it that gets the edit candidates). It's quite elegant. It uses expressions that will be unfamiliar to many, but it can be teased apart with a bit of effort that we'll discuss in class.
+
+Modify the `main` method so that it gets the vector space candidates (top 20) and the candidates that are one and two edits away from the typo. The output should now look something like the following.
+
+
+```
+> run-main appliednlp.spell.SpellingCorrector "This Facebook app shows that she is there favorite acress in tonw" /usr/share/dict/words /tmp/masc_vocab.txt
+[info] Running appliednlp.spell.SpellingCorrector This Facebook app shows that she is there favorite acress in tonw /usr/share/dict/words /tmp/masc_vocab.txt
+Detecting spelling errors in: This Facebook app shows that she is there favorite acress in tonw
+ERROR: acress
+  VS: Dress Paracress Press acceptress acre acred acres acrestaff acridness actress acupress creatress cress crestless dress pennycress press restress sacredness tress
+  ED1: access acres across actress caress cress
+  ED2: Access Acres Across Dress Press Stress abbess access acre acreak acream acred acres acrose across actless actress acupress acyesis address adless adpress afresh aggress agrees airless areas arrest arses assess atresy aureus awless ayless cares caress carest carless cess chess crass cress crest crews criss cross dress duress egress hatress ogress press siress stress tress
+ERROR: tonw
+  VS: ton tonal tone toned toner tones tong tonga tongs tongue tonic tonish tonjon tonk tonkin tonous tons tonsor tonus tony
+  ED1: ton tone tong tonk tons tony tow town
+  ED2: Bon Boni Con Conn Cons Don Donn Dont Dow Down Fon Fong Gona Gond Gone Gow Hon Hong How Ione Ioni Jon Jong Joni Know Kong Lone Long Lonk Low Mon Mona Mono Mont Nona None Now Ron Rong Snow Son Song Sony Stone Tong Tony Town Won Wong Wow Zone atone atony bon bond bone bong bonk bony bouw bow con cond cone conk conn cony cow don done dong donk dont dow down enow eon fono fons font fow gon gone gong gony gown hone hong honk how ion jong jow know kon kona lone long low lown mon mona mone mong monk mono mow mown non none now on ona one ons oons oont ow own pon pond pone pong pont pony pow rond rone row snow son sond song sonk sons sow sown stond stone stong stony stow tan tana tane tang tanh tank taw tawn ten tend teng tens tent tew thaw thew thon thone thong thow tin tind tine ting tink tint tiny to toa toad toat tobe toby tock toco tod tode tody toe toed toes toff toft tofu tog toga togs togt toho toi toil toit toke toko tol told tole toll tolt tolu tom tomb tome ton tonal tone toned toner tones tong tonga tongs tonic tonk tons tonus tony too took tool toom toon toop toot top tope toph topi topo tops tor tora torc tore torn toro tort toru tory tos tosh toss tost tosy tot tote toto toty tou toug toup tour tout tow towan towd town towns towny towy tox toxa toy toys toze tron trona tronc trone trow tun tuna tund tune tung tunk tuno tunu tuny tw two tynd vow won wone wong wont wow yon yond yont yow zone
+[success] Total time: 16 s, completed Feb 6, 2013 12:17:51 PM
+```
+
+### Generate API documentation
+
+One of the advantages of using a build system like SBT is that it is easy to produce browsable API documentation. On the SBT command line type `doc`, and then point a browser to the `target/api/index.html` file. E.g. for me it is:
+
+```
+file:///Users/jbaldrid/devel/applied-nlp/target/api/index.html
+```
+
+Once you have done this, go back to your code and change the CandidateGenerator trait to include [documentation that can be picked up by ScalaDoc](http://docs.scala-lang.org/style/scaladoc.html) and added to the browsable documentation. 
+
+```scala
+/**
+ * Candidate generators produce valid words from the vocabulary that
+ * are close (by some measure) to the typo.
+ */
+trait CandidateGenerator {
+
+  /**
+   * Produce a set of candidates for the typo.
+   *
+   * @param typo the typo that we need candidates for
+   * @return the set of candidates as determined by this candidate generator
+   */
+  def apply(typo: String): Set[String]
+}
+```
+
+"Recompile" the documentation using the `doc` command in SBT and then reload the `index.html` file and click on the CandidateGenerator link on the left hand side. You'll see the "Candidate generators produce..." line at the top of the page. Next click on the link for the `apply` method, and you'll see the documentation about the parameters and the return values.
+
+This is an easy way to document your code. You'll be thanked not only by anyone using your software, but also by your future self when you come back to it after a year.
+
+### Creating and using a unigram language model
+
+We have lots of candidates, but we want to pick the best one. As we discussed (and also discussed in Norvig's article), this involves two components: an error model P(typo|candidate) and a language model P(candidate). Let's first focus on the latter. To get a unigram language model, we simply need to read in a text file (the bigger the better) and count the number of tokens of each word type. The probability of a word is then its count divided by the number of tokens in the entire text. Let's use the `all-written.txt` file from the MASC corpus that I showed how to create in [the tutorial about Unix pipelines](http://bcomposes.wordpress.com/2013/01/30/unix-pipelines-for-basic-spelling-error-detection/). Put that file in the `/tmp` directory.
+
+Now, modify the `main` method in SpellingCorrector so that it computes a unigram language model from `all-written.txt`. Then, in the part that suggests candidates, have it output the word that has the highest probability of all the candidates.
