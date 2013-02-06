@@ -60,13 +60,16 @@
 * Readings (2/6)
   * [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
   * [Manning et al, Chapter 17](http://nlp.stanford.edu/IR-book/pdf/17hier.pdf), Sections 17.1-17.4.
-* Due. Homework 2: Regular expressions
+* Due. [[Homework2]]: Regular expressions
 
 ### Week 5. February 11
 * Topics
   * Classification
   * Evaluation
-  * Visualization
+* Readings (2/11)
+  * [Manning et al, Chapter 13](http://nlp.stanford.edu/IR-book/pdf/13bayes.pdf), Sections 13.1,13.2,13.6
+* Readings (2/13)
+  * [Manning et al, Chapter 14](http://nlp.stanford.edu/IR-book/pdf/14vcat.pdf), Sections 14.0,14.1,14.3-14.5
 * Due. Project: step 2
 
 ### Week 6. February 18
