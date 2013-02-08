@@ -6,7 +6,7 @@
 
 Your starting point is a set of stub programs that are in [the course repository](https://github.com/utcompling/applied-nlp). Clone it or pull the latest and look into the `applied-nlp/homework/hw2` directory. These are incomplete implementations that handle a few things for you (such as code to test your code), and have comments embedded in them to help you solve the problems.
 
-Your submission will be a zipped up file with your implementations for each problem in it. Submit it on Blackboard as <lastname>_<firstname>_hw2.zip. Please follow the same instructions as for [[Homework1]] with respect how to package up the solutions before submission.
+Your submission will be a zipped up file with your implementations for each problem in it. Submit it on Blackboard as `<lastname>_<firstname>_hw2.tgz`. Please follow the same instructions as for [[Homework1]] with respect how to package up the solutions before submission.
 
 If you don’t absolutely need to have words on paper, don’t print this homework description out. It has a lot of example output that makes it lengthy, and it will be easier to do some cutting and pasting etc right from the webpage.
 
