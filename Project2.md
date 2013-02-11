@@ -59,11 +59,11 @@ $ tshrdlu run tshrdlu.twitter.StatusStreamer
 
 Look at the `tshrdlu.twitter` package (meaning the files in `src/main/scala/tshrdlu/twitter` and the definitions contained in them). Look at how the classes, traits, and objects are related and used.
 
-**Written**: Briefly describe how the authorization properties you specified above make their way from your Unix environment to the Configuration object. (**Hint**: look at the `bin/tshrdlu` script.)
+**Written**: Briefly describe how the authorization properties you specified above make their way from your Unix environment to the Configuration object. (*Hint*: look at the `bin/tshrdlu` script.)
 
 **Written**: In two to three paragraphs, explain what you understand about how the code works, including how classes, traits, mix-ins, and objects are used.
 
-*Tip*: focus on how LocationStreamer enables locations to be following with just the following declaration.
+*Tip*: focus on how LocationStreamer enables locations to be followed with just the following declaration.
 
 ```scala
 object LocationStreamer extends FilteredStreamer with LocationFilter
@@ -86,7 +86,7 @@ You will see a bunch of tweets go by, the majority of which should be English. H
 
 **Tip**: A good basic strategy is to ensure that some number and/or proportion of words in the tweet match the vocabulary of English.
 
-**Tip**: You may want to removed/ignore the non-word items like web links, at mentions and hashtags.
+**Tip**: You may want to remove/ignore the non-word items like web links, at mentions and hashtags.
 
 **Written**: When you are satified with your development, describe in a paragraph or two what you did in the `isEnglish` method to improve it.
 
@@ -123,7 +123,7 @@ Change the implementation of the `getPolarity` method in PolarityStatusListener 
   * if the number of positive words is less than the number of negative words, the tweet is negative
   * otherwise, the tweet is neutral
 
-There are positive and negative lexicons in the `src/main/resources/lang/eng/lexcion` directory. Look at `LanguageUtils.scala` to see how you can get those read in as a `Set[String]` that you can use to determine the above counts. You are welcome to add other resources that you think might help.
+There are positive and negative lexicons in the `src/main/resources/lang/eng/lexicon` directory. Look at `LanguageUtils.scala` to see how you can get those read in as a `Set[String]` that you can use to determine the above counts. You are welcome to add other resources that you think might help.
 
 **Written**: Give the summary output after at least 300 tweets.
 
@@ -134,7 +134,7 @@ There are positive and negative lexicons in the `src/main/resources/lang/eng/lex
 
 ### 7. Run the sentiment analyzer with term filters
 
-The PolarityTermStreamer object is inert in the stub file. Extend the classes and traits necessary to make it into an streaming app that filters by terms and assigns polarity to them.
+The PolarityTermStreamer object is inert in the stub file. Extend the classes and traits necessary to make it into a streaming app that filters by terms and assigns polarity to them.
 
 **Note**: This requires nothing more than a single line using `extends` and `with`.
 
