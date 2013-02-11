@@ -34,7 +34,7 @@
 * White, [Hadoop: The Definitive Guide](http://hadoopbook.com/)
 
 ## Scala tutorials
-* My Scala tutorials. They are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
+* My Scala tutorials for beginning programmers. Though they are oriented toward first time programmers, but contain much that is useful for experienced programmers getting familiar with Scala.
   1. [The Scala REPL, expressions, variables, basic types, simple functions, saving and running programs, comments.](http://bcomposes.wordpress.com/2011/08/22/first-steps-in-scala-for-first-time-programmers-part-1/)
   2. [Tuples, Lists, methods on Lists and Strings](http://bcomposes.wordpress.com/2011/08/24/first-steps-in-scala-for-beginning-programmers-part-2/)
   3. [Conditional execution with if-else blocks and matching](http://bcomposes.wordpress.com/2011/08/26/first-steps-in-scala-for-beginning-programmers-part-3/)
@@ -52,8 +52,9 @@
   15. [Student questions about Scala, Part 2](http://bcomposes.wordpress.com/2012/03/01/student-questions-about-scala-part-2/)
   16. [Incorporating and using OpenNLP in Scalabha’s SBT build system](http://bcomposes.wordpress.com/2012/04/10/incorporating-and-using-opennlp-in-scalabhas-sbt-build-system/)
   17. [Basic XML processing with Scala](http://bcomposes.wordpress.com/2012/05/04/basic-xml-processing-with-scala/)
-  18. [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
-  19. [Using twitter4j with Scala to access streaming tweets](http://bcomposes.wordpress.com/2013/02/09/using-twitter4j-with-scala-to-access-streaming-tweets/)
+* My Scala tutorials about APIs and particular topics
+  * [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
+  * [Using twitter4j with Scala to access streaming tweets](http://bcomposes.wordpress.com/2013/02/09/using-twitter4j-with-scala-to-access-streaming-tweets/)
 * [Scala School](http://twitter.github.com/scala_school/): Resources created by Twitter for training programmers new to Scala. 
 * [Stackoverflow Scala Tutorial](http://stackoverflow.com/tags/scala/info): organized links to answers on Stackoverflow that cover many questions in Scala.
 * [SimplyScala](http://www.simplyscala.com/): tutorial and online REPL for beginning programmers
