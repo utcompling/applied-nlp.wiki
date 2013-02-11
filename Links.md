@@ -53,6 +53,7 @@
   16. [Incorporating and using OpenNLP in Scalabha’s SBT build system](http://bcomposes.wordpress.com/2012/04/10/incorporating-and-using-opennlp-in-scalabhas-sbt-build-system/)
   17. [Basic XML processing with Scala](http://bcomposes.wordpress.com/2012/05/04/basic-xml-processing-with-scala/)
   18. [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
+  19. [Using twitter4j with Scala to access streaming tweets](http://bcomposes.wordpress.com/2013/02/09/using-twitter4j-with-scala-to-access-streaming-tweets/)
 * [Scala School](http://twitter.github.com/scala_school/): Resources created by Twitter for training programmers new to Scala. 
 * [Stackoverflow Scala Tutorial](http://stackoverflow.com/tags/scala/info): organized links to answers on Stackoverflow that cover many questions in Scala.
 * [SimplyScala](http://www.simplyscala.com/): tutorial and online REPL for beginning programmers
