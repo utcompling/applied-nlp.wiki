@@ -1,6 +1,6 @@
 # Course project, Phase 2
 
-**DUE**: February 15, 2013, 1pm CST
+**DUE**: February 18, 2013, 1pm CST
 
 ## Preamble
 
