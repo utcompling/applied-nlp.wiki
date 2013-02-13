@@ -48,7 +48,7 @@
   * [SBT, scalabha, packages, build systems](http://bcomposes.wordpress.com/2011/10/26/first-steps-in-scala-for-beginning-programmers-part-11/)
   * [Manning et al, Chapter 6](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Section 6.3.
 
-* Due. Project: [Phase 1](https://github.com/utcompling/applied-nlp/wiki/Project1)
+* Due. [Project Phase One](Project1)
 
 ### Week 4. February 4
 * Topics
@@ -70,7 +70,7 @@
   * [Manning et al, Chapter 13](http://nlp.stanford.edu/IR-book/pdf/13bayes.pdf), Sections 13.1,13.2,13.6
 * Readings (2/13)
   * [Manning et al, Chapter 14](http://nlp.stanford.edu/IR-book/pdf/14vcat.pdf), Sections 14.0,14.1,14.3-14.5
-* Due. Project: step 2
+* Due. [Project Phase Two](Project2)
 
 ### Week 6. February 18
 * Topics
