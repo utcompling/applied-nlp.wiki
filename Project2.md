@@ -149,7 +149,7 @@ The PolarityLocationStreamer is inert in the stub file. Fix that as you did for 
 **Written**: Provide the summary output after at least 50 tweets for each of the following cities:
 
 * Austin: -97.8 30.25 -97.65 30.35
-* San Francisco: -122.75 36.8 -121.75 
+* San Francisco: -122.75 36.8 -121.75 37.8
 * New York City: -74 40 -73 41
 
 ### Extra
@@ -160,7 +160,6 @@ Take any of the above further, e.g.:
 * Use an off-the-shelf polarity classifier rather than the lexicon-based one.
 * Modify the location streamers so that they output latitude and longitude as well, and then plot the tweets using an application like Google Earth.
 * Compute unigram distributions for the different cities based on the tweets that are produced in each and produce word clouds for them.
-
 
 
 
