@@ -95,16 +95,16 @@ Columns give predicted counts. Rows give gold counts.
 
 The rows show the true, gold label counts and the columns give the predicted cluster id counts. If the clustering worked, there should be one column for each row that contains all the counts, so this output indicates that something is amiss. The picture of the clusters above shows that the clusters are all very distinct, so we should have perfect clustering for this particular set of points. Make the obvious fix to the options (no change in code needed) and rerun -- you should now get it all perfectly.
 
-****Written****: Give the command and include the output of the confusion matrix from this fix.
+**Written**: Give the command and include the output of the confusion matrix from this fix.
 
 You now have most of the elements in place for computing k-means clusters for a variety of datasets.
 
 **Tip**: Note that there are short forms for some of the options and for some of the option values, e.g. all of the following are equivalent ways of getting cosine distance:
 
-* `--dist euclidean`
-* `--dist e`
-* `-d euclidean`
-* `-d e`
+* `--dist cosine`
+* `--dist c`
+* `-d cosine`
+* `-d c`
 
 ### 2. Scaling dimensions
 
@@ -177,7 +177,7 @@ Hook up SchoolsCreator to the Cluster main method so that it can be used when th
 
 #### Part (b)
 
-The confusion matrix gives us a sense of the overall quality of the clusters, but it doesn’t show us which items fell into which confusion cell. Enable the --report option to get more detailed output by calling the `outputClusterReport` method with the appropriate arguments. For each kind of assignment of a predicted cluster to a true cluster, it prints which items had that signature. 
+The confusion matrix gives us a sense of the overall quality of the clusters, but it doesn’t show us which items fell into which confusion cell. Enable the `--report` option to get more detailed output by calling the `outputClusterReport` method with the appropriate arguments. For each kind of assignment of a predicted cluster to a true cluster, it prints which items had that signature. 
 
 **Written**: Based on the output, briefly discuss the outliers.
 
@@ -185,7 +185,7 @@ The confusion matrix gives us a sense of the overall quality of the clusters, bu
 
 Do the same, but with k=4 and also outputting the centroids.
 
-*Written*: What is the structure of the data that was found? Describe the composition of the four clusters and and what they indicate. (Include your output.)
+**Written**: What is the structure of the data that was found? Describe the composition of the four clusters and and what they indicate. (Include your output.)
 
 ### 4. Birth and death rates of countries.
 
@@ -214,10 +214,10 @@ Now we finally get to authorship analysis of the Federalist papers. For this, yo
 This problem requires getting results using simple pre-defined features, basically to get plumbing code taken care of and as a sanity check before you do your own.  You do this by modifying `FederalistCreator` in `PointCreator.scala`. Do the following:
 
 * Use the FederalistArticleExtractor object to turn the file into articles with extracted information. (This is my solution to the Federalist problem from HW2.)
-* Implement the extractSimple method so that, for each article, it computes the count of "the", "people", and "which" and creates a Point from these values.  
+* Implement the `extractSimple` method so that, for each article, it computes the count of "the", "people", and "which" and creates a Point from these values.  
 * Ensure that the labels, ids, and points are returned by FederalistCreator, as appropriate.
 
-**Tip**: Consider using the SimpleTokenizer object in chalk.util.StringUtils. It takes a String and returns an IndexedSeq[String], with one token per element of the sequence.
+**Tip**: Consider using the SimpleTokenizer object in `chalk.util.StringUtils`. It takes a String and returns an IndexedSeq[String], with one token per element of the sequence.
 
 You can now run k-means on the points in the three dimensions extracted. For k=4, euclidean distance and no transformation (the identity transformer), you should get the following output.
 
@@ -262,6 +262,7 @@ Once you start getting a lot of dimensions, k-means can get overwhelmed and do a
 
 **Note**: You can achieve nearly perfect results. My own full feature extraction leads to the following confusion matrix:
 
+```
 --------------------------------------------------------------------------------
 Confusion matrix.
 Columns give predicted counts. Rows give gold counts.
@@ -274,6 +275,7 @@ Columns give predicted counts. Rows give gold counts.
 ---------------------------------
 25    5    4    51
 [0]    [1]    [2]    [3]
+```
 
 So, just one article goes amiss, and it’s sensible because it is a Madison article that was grouped with the articles written by both Hamilton and Madison (suggesting, perhaps, that Madison was the "main" author of those joint works).
 
