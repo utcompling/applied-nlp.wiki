@@ -48,7 +48,7 @@ Go to the directory `$ANLP_DIR/data/cluster/generated`. In this directory, youâ€
 
 This file contains the x-y coordinates for points that have been randomly generated from three centroids (sampling from independent Gaussian distributions for each dimension). Hereâ€™s what they look like graphically:
 
-ADD LINK TO IMAGE
+![equal variance clusters](https://github.com/utcompling/applied-nlp/blob/master/data/cluster/generated/clusters_equal_variance.png)
 
 The three clusters are very clear, so k-means should be able to do a good job with them.
 
@@ -114,7 +114,7 @@ $ANLP_DIR/data/cluster/generated/clusters_bigger_x_variance.dat
 
 The points in this dataset were generate from the same centroids as the in the previous problem, but the variance in the x dimension was increased from 1.0 to 5.0 (you can see the R code in `generate_clusters.R` to see how). Visually, the clusters look like this:
 
-ADD LINK TO IMAGE
+![unequal variance image](https://github.com/utcompling/applied-nlp/blob/master/data/cluster/generated/clusters_bigger_x_variance.png)
 
 The x values have been stretched out, which leads to many points ending up closer to points from other clusters. So, k-means is pretty much guaranteed to do poorly if we use the exact values as given in the dataset.
 
