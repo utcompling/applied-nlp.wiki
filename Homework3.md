@@ -20,7 +20,7 @@ Notes:
 
 Fork the [applied-nlp repository](https://github.com/utcompling/applied-nlp). (If you've already forked it, you'll need to fetch and merge upstream from the master repo---see [the instructions for forking](https://help.github.com/articles/fork-a-repo).) 
 
-**Note for anyone who isn't a student in the class**: If you are trying this homework out after it is due, you may find that the contents of the repository have changed. In that case, you can download [version 0.2.0](https://github.com/utcompling/applied-nlp/archive/v0.2.0.tar.gz).
+**Note for anyone who isn't a student in the class**: If you are trying this homework out after it is due, you may find that the contents of the repository have changed. In that case, you can download [version 0.2.0](https://github.com/utcompling/applied-nlp/archive/v0.2.0.tar.gz). (Also available as tag v0.2.0 in the repo.)
 
 Make sure you've completed the steps in the applied-nlp README.
 
