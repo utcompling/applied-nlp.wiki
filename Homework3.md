@@ -60,10 +60,12 @@ This is a plumbing problem: all the code is pretty much in place except for the 
 
 The first step is to create the reader. In `PointCreator.scala` modify the `DirectCreator` object so that it can read in a file like `clusters_equal_variance.dat` and return the values required to comply with the `PointCreator` trait. Then modify `Cluster` in `Cluster.scala` so that you get the following output when it is run with the command-line arguments given below:
 
+```bash
 $ anlp app Cluster -k 3 -c clusters_equal_variance.dat
 [5.796363636363637,3.7084848484848485]
 [-1.0533333333333335,-1.3621428571428567]
 [-1.7792000000000001,6.305599999999999]
+```
 
 You'll of course need to do several things for this, such as selecting a DistanceFunction and creating a Kmeans instance based on the command-line options and any arguments they need.
 
@@ -77,6 +79,7 @@ Just given the centroids, we don’t know if they are any good, so let's evaluat
 
 Now when you run with the same options, you should get the following output.
 
+```bash
 $ anlp app Cluster -k 3 clusters_equal_variance.dat
 --------------------------------------------------------------------------------
 Confusion matrix.
@@ -88,6 +91,7 @@ Columns give predicted counts. Rows give gold counts.
 -------------------------
 33	43	24
 [0]	[1]	[2]
+```
 
 The rows show the true, gold label counts and the columns give the predicted cluster id counts. If the clustering worked, there should be one column for each row that contains all the counts, so this output indicates that something is amiss. The picture of the clusters above shows that the clusters are all very distinct, so we should have perfect clustering for this particular set of points. Make the obvious fix to the options (no change in code needed) and rerun -- you should now get it all perfectly.
 
