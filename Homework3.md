@@ -1,6 +1,6 @@
 ## Clustering
 
-**DUE**: February 22, 2013 by 1pm
+**DUE**: February 25, 2013 by 1pm
 
 ### Preamble
 
