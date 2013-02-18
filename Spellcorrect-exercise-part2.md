@@ -134,5 +134,30 @@ ERROR: tonw
 
 Add a bigram language model and use that to predict the correct candidate rather than the unigram model. Output predictions using both the unigram language model and the bigram one. Use the unigram model as a backoff model when the bigram language model doesn't have any entries for the previous word.
 
+Here's what your output should look like.
 
-
+```
+> run-main appliednlp.spell.SpellingCorrector "This Facebook app shows that she is there favorite acress in tonw" /usr/share/dict/words /tmp/masc_vocab.txt /tmp/all-written.txt
+[info] Running appliednlp.spell.SpellingCorrector This Facebook app shows that she is there favorite acress in tonw /usr/share/dict/words /tmp/masc_vocab.txt /tmp/all-written.txt
+Detecting spelling errors in: This Facebook app shows that she is there favorite acress in tonw
+ERROR: acress
+  VS: Dress Paracress Press acceptress acre acred acres acrestaff acridness actress acupress creatress cress crestless dress pennycress press restress sacredness tress
+  ED1: access acres across actress caress cress
+  ED2: Access Acres Across Dress Press Stress abbess access acre acreak acream acred acres acrose across actless actress acupress acyesis address adless adpress afresh aggress agrees airless areas arrest arses assess atresy aureus awless ayless cares caress carest carless cess chess crass cress crest crews criss cross dress duress egress hatress ogress press siress stress tress
+  Best based on unigram LM: across
+ERROR: tonw
+  VS: ton tonal tone toned toner tones tong tonga tongs tongue tonic tonish tonjon tonk tonkin tonous tons tonsor tonus tony
+  ED1: ton tone tong tonk tons tony tow town
+  ED2: Bon Boni Con Conn Cons Don Donn Dont Dow Down Fon Fong Gona Gond Gone Gow Hon Hong How Ione Ioni Jon Jong Joni Know Kong Lone Long Lonk Low Mon Mona Mono Mont Nona None Now Ron Rong Snow Son Song Sony Stone Tong Tony Town Won Wong Wow Zone atone atony bon bond bone bong bonk bony bouw bow con cond cone conk conn cony cow don done dong donk dont dow down enow eon fono fons font fow gon gone gong gony gown hone hong honk how ion jong jow know kon kona lone long low lown mon mona mone mong monk mono mow mown non none now on ona one ons oons oont ow own pon pond pone pong pont pony pow rond rone row snow son sond song sonk sons sow sown stond stone stong stony stow tan tana tane tang tanh tank taw tawn ten tend teng tens tent tew thaw thew thon thone thong thow tin tind tine ting tink tint tiny to toa toad toat tobe toby tock toco tod tode tody toe toed toes toff toft tofu tog toga togs togt toho toi toil toit toke toko tol told tole toll tolt tolu tom tomb tome ton tonal tone toned toner tones tong tonga tongs tonic tonk tons tonus tony too took tool toom toon toop toot top tope toph topi topo tops tor tora torc tore torn toro tort toru tory tos tosh toss tost tosy tot tote toto toty tou toug toup tour tout tow towan towd town towns towny towy tox toxa toy toys toze tron trona tronc trone trow tun tuna tund tune tung tunk tuno tunu tuny tw two tynd vow won wone wong wont wow yon yond yont yow zone
+  Best based on unigram LM: town
+ERROR: acress
+  VS: Dress Paracress Press acceptress acre acred acres acrestaff acridness actress acupress creatress cress crestless dress pennycress press restress sacredness tress
+  ED1: access acres across actress caress cress
+  ED2: Access Acres Across Dress Press Stress abbess access acre acreak acream acred acres acrose across actless actress acupress acyesis address adless adpress afresh aggress agrees airless areas arrest arses assess atresy aureus awless ayless cares caress carest carless cess chess crass cress crest crews criss cross dress duress egress hatress ogress press siress stress tress
+  Best based on bigram LM: access
+ERROR: tonw
+  VS: ton tonal tone toned toner tones tong tonga tongs tongue tonic tonish tonjon tonk tonkin tonous tons tonsor tonus tony
+  ED1: ton tone tong tonk tons tony tow town
+  ED2: Bon Boni Con Conn Cons Don Donn Dont Dow Down Fon Fong Gona Gond Gone Gow Hon Hong How Ione Ioni Jon Jong Joni Know Kong Lone Long Lonk Low Mon Mona Mono Mont Nona None Now Ron Rong Snow Son Song Sony Stone Tong Tony Town Won Wong Wow Zone atone atony bon bond bone bong bonk bony bouw bow con cond cone conk conn cony cow don done dong donk dont dow down enow eon fono fons font fow gon gone gong gony gown hone hong honk how ion jong jow know kon kona lone long low lown mon mona mone mong monk mono mow mown non none now on ona one ons oons oont ow own pon pond pone pong pont pony pow rond rone row snow son sond song sonk sons sow sown stond stone stong stony stow tan tana tane tang tanh tank taw tawn ten tend teng tens tent tew thaw thew thon thone thong thow tin tind tine ting tink tint tiny to toa toad toat tobe toby tock toco tod tode tody toe toed toes toff toft tofu tog toga togs togt toho toi toil toit toke toko tol told tole toll tolt tolu tom tomb tome ton tonal tone toned toner tones tong tonga tongs tonic tonk tons tonus tony too took tool toom toon toop toot top tope toph topi topo tops tor tora torc tore torn toro tort toru tory tos tosh toss tost tosy tot tote toto toty tou toug toup tour tout tow towan towd town towns towny towy tox toxa toy toys toze tron trona tronc trone trow tun tuna tund tune tung tunk tuno tunu tuny tw two tynd vow won wone wong wont wow yon yond yont yow zone
+  Best based on bigram LM: town
+```
