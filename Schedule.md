@@ -1,5 +1,5 @@
 ### Notes:
-* Assignment submissions are due by 1pm on the Friday of the week indicated. (They will also be clearly indicated in each homework description.)
+* Unless otherwise noted, assignment submissions are due by 1pm on the Friday of the week indicated. (They will also be clearly indicated in each homework description.)
 * The schedule is subject to change, as the semester progresses, however any changes will be made at least one week in advance of the dates affected.
 
 ***
@@ -65,22 +65,22 @@
 ### Week 5. February 11
 * Topics
   * Classification
-  * Evaluation
 * Readings (2/11)
   * [Manning et al, Chapter 13](http://nlp.stanford.edu/IR-book/pdf/13bayes.pdf), Sections 13.1,13.2,13.6
 * Readings (2/13)
   * [Manning et al, Chapter 14](http://nlp.stanford.edu/IR-book/pdf/14vcat.pdf), Sections 14.0,14.1,14.3-14.5
-* Due. [Project Phase Two](Project2)
 
 ### Week 6. February 18
 * Topics
+  * Evaluation
   * Part-of-speech Tagging
   * Sentiment analysis
-* Due. Homework 3: Clustering
+* Due (2/18). [Project Phase Two](Project2)
 
 ### Week 7. February 25
 * Topics
   * Topic models
+* Due (2/25): [[Homework3]]: Clustering
 * Due. Project: step 3
 
 ### Week 8. March 4
