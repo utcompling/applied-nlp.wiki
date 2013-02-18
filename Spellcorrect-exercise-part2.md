@@ -1,5 +1,7 @@
 If you haven't completed it already, do [[SpellCorrect-Exercise]].
 
+After you go through all the steps yourself, have a look at a [solution](https://gist.github.com/jasonbaldridge/4978840) that covers all of the steps
+
 ### Step one: rank candidates using cosine similarity
 
 For each spelling error, compute the [cosine](http://en.wikipedia.org/wiki/Cosine_similarity) between it and all the candidates returned from the inverted index. Then output the top 20 candidates based on the values obtained. 
