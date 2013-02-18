@@ -73,7 +73,6 @@
 ### Week 6. February 18
 * Topics
   * Evaluation
-  * Part-of-speech Tagging
   * Sentiment analysis
 * Due (2/18). [Project Phase Two](Project2)
 
@@ -86,6 +85,7 @@
 ### Week 8. March 4
 * Topics
   * Deduplication
+  * Part-of-speech Tagging
   * Named entity recognition
 * Due. Homework 4: Classification
 
