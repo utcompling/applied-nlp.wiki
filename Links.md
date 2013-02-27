@@ -55,6 +55,7 @@
 * My Scala tutorials about APIs and particular topics
   * [Processing JSON in Scala using Jerkson](http://bcomposes.wordpress.com/2012/05/12/processing-json-in-scala-with-jerkson/)
   * [Using twitter4j with Scala to access streaming tweets](http://bcomposes.wordpress.com/2013/02/09/using-twitter4j-with-scala-to-access-streaming-tweets/)
+  * [Using twitter4j with Scala to perform user actions](http://bcomposes.wordpress.com/2013/02/26/using-twitter4j-with-scala-to-perform-user-actions/)
 * [Scala School](http://twitter.github.com/scala_school/): Resources created by Twitter for training programmers new to Scala. 
 * [Stackoverflow Scala Tutorial](http://stackoverflow.com/tags/scala/info): organized links to answers on Stackoverflow that cover many questions in Scala.
 * [SimplyScala](http://www.simplyscala.com/): tutorial and online REPL for beginning programmers
