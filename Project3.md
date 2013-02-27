@@ -20,7 +20,7 @@ Your code submission will be contained in your fork of the tshrdlu repository. Y
 
 Read [the Twitter4j tutorial blog post about doing user actions](http://bcomposes.wordpress.com/2013/02/26/using-twitter4j-with-scala-to-perform-user-actions/).
 
-In your tshrdlu fork, update it to the latest version of tshrdlu and add code that allows you to automatically follow all "_anlp" followers of the @appliednlp account. Then, invoke that code---this way every one will be following everyone in the class.
+In your tshrdlu fork, update it to the latest version of tshrdlu ([v0.1.3](https://github.com/utcompling/tshrdlu/tree/v0.1.3)) and add code that allows you to automatically follow all "_anlp" followers of the @appliednlp account. Then, invoke that code---this way every one will be following everyone in the class.
 
 Note: you should add your `twitter4j.properties` file to the main tshrdlu directory as that is what is needed for authentication for version 0.1.3 of tshrdlu..
 
