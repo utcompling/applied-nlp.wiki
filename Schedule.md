@@ -80,14 +80,13 @@
 * Topics
   * Topic models
 * Due (2/25): [[Homework3]]: Clustering
-* Due. Project: step 3
 
 ### Week 8. March 4
 * Topics
   * Deduplication
   * Part-of-speech Tagging
   * Named entity recognition
-* Due. Homework 4: Classification
+* Due (3/8). [Project Phase Three](Project3)
 
 Spring Break. March 11-16
 
@@ -95,33 +94,34 @@ Spring Break. March 11-16
 * Topics
   * PageRank
   * Label propagation
-* Due. Project: step 4
+* Due. Homework 4: Classification
 
 ### Week 10. March 25
 * Topics
   * Text analysis pipelines
   * Hadoop
-* Due. Homework 5: Sentiment analysis
+* Due. Project: step 4
 
 ### Week 11. April 1
 * Topics
   * Hadoop
   * Visualization
-* Due. Project: step 5
+* Due. Homework 5: Sentiment analysis
 
 ### Week 12. April 8
 * Topics
   * Geolocation
-* Due. Homework 6: Scaling, visualization
+* Due. Project: step 5
 
 ### Week 13. April 15
 * Topics
   * Streaming data
-* Due. Project: step 6
+* Due. Homework 6: Scaling, visualization
 
 ### Week 14. April 22
 * Topics
   * Parsing
+* Due. Project: step 6
 
 ### Week 15. April 29
 * Topics
