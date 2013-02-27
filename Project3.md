@@ -26,7 +26,14 @@ Note: you should add your `twitter4j.properties` file to the main tshrdlu direct
 
 ### 2. Adapt and extend the starting code to create new behaviors and/or capabilities
 
-The code in tshrdlu allows mixing of stream and user access via Twitter4j so that it is possible to do automatic responses with a twitter bot. What is there provides a scaffolding with very limited capabilities. There is also code to cluster tweets from the stream in the object tshrdlu.twitter.ClusterStream.
+The code in tshrdlu allows mixing of stream and user access via Twitter4j so that it is possible to do automatic responses with a twitter bot. What is there provides a scaffolding with very limited capabilities.
+
+* `tshrdlu.twitter.ReactiveBot`: a sample bot that has a listener which allows it to
+  * process some simple messages (e.g. you can tell it to "follow @foo @bar" and it will follow them) 
+  * respond to messages sent to it (as @-replies)---it does this by searching twitter for several terms in the initiating message and then selecting one of the found tweets at random (provided it doesn't mention any users)
+* `tshrdlu.twitter.ClusterStream`: cluster tweets from the Twitter stream
+  * note the `tshrdlu.twitter.StatusClusterer` object, which does most of the work in this regard and should be fairly reusable for other clustering needs
+* the code in the [twitter4j-tutorial repository](https://github.com/jasonbaldridge/twitter4j-tutorial) may also be useful
 
 Expand on this in some interesting way(s), e.g.
 
