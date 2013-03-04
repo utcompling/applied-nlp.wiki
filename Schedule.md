@@ -83,6 +83,7 @@
 
 ### Week 8. March 4
 * Topics
+  * In class exercise: [Topic Modelling](TopicModel-Exercise)
 
 * Due (3/8). [Project Phase Three](Project3)
 
