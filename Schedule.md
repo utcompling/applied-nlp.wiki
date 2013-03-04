@@ -83,28 +83,27 @@
 
 ### Week 8. March 4
 * Topics
-  * Deduplication
-  * Part-of-speech Tagging
-  * Named entity recognition
+
 * Due (3/8). [Project Phase Three](Project3)
 
 Spring Break. March 11-16
 
 ### Week 9. March 18
 * Topics
-  * PageRank
-  * Label propagation
+  * Deduplication
+  * Part-of-speech Tagging
+  * Named entity recognition
 * Due. Homework 4: Classification
 
 ### Week 10. March 25
 * Topics
-  * Text analysis pipelines
-  * Hadoop
+  * PageRank
+  * Label propagation
 * Due. Project: step 4
 
 ### Week 11. April 1
 * Topics
-  * Hadoop
+  * Text analysis pipelines
   * Visualization
 * Due. Homework 5: Sentiment analysis
 
