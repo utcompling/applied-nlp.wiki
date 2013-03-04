@@ -21,3 +21,5 @@ Compute topics by following [the instructions for command-line usage for computi
 Create a project that uses Mallet as a dependency and compute topics using Mallet as an API rather from the command-line. This means that you can have a topic model as a first-class object in your application, rather than having to obtain it indirectly via computing it on the command-line, reading in output from it, etc.
 
 This is not hard, but it requires you to do some of the sleuthing that is necessary for working with code like this in the real world.
+
+Also, you can just wimp out and look at Mallet's page on [Topic Modeling for Java Developers](http://mallet.cs.umass.edu/topics-devel.php) and convert the code given there to Scala.
