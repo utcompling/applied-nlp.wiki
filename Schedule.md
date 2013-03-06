@@ -105,12 +105,13 @@ Spring Break. March 11-16
 ### Week 11. April 1
 * Topics
   * Text analysis pipelines
-  * Visualization
+  * Hadoop and [Spark](http://spark-project.org/)
 * Due. Homework 5: Sentiment analysis
 
 ### Week 12. April 8
 * Topics
   * Geolocation
+  * Spark 
 * Due. Project: step 5
 
 ### Week 13. April 15
