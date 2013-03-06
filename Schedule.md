@@ -106,6 +106,7 @@ Spring Break. March 11-16
 * Topics
   * Text analysis pipelines
   * Hadoop and [Spark](http://spark-project.org/)
+  * Amazon Web Services
 * Due. Homework 5: Sentiment analysis
 
 ### Week 12. April 8
