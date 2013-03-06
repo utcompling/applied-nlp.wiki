@@ -84,7 +84,6 @@
 ### Week 8. March 4
 * Topics
   * In class exercise: [Topic Modelling](TopicModel-Exercise)
-
 * Due (3/8). [Project Phase Three](Project3)
 
 Spring Break. March 11-16
@@ -106,7 +105,7 @@ Spring Break. March 11-16
 * Topics
   * Text analysis pipelines
   * Hadoop and [Spark](http://spark-project.org/)
-  * Amazon Web Services
+  * [Amazon Web Services](https://aws.amazon.com/)
 * Due. Homework 5: Sentiment analysis
 
 ### Week 12. April 8
