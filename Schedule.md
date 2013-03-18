@@ -90,15 +90,15 @@ Spring Break. March 11-16
 
 ### Week 9. March 18
 * Topics
-  * Deduplication
   * Part-of-speech Tagging
   * Named entity recognition
+  * Label propagation
 * Due. Homework 4: Classification
 
 ### Week 10. March 25
 * Topics
+  * Deduplication
   * PageRank
-  * Label propagation
 * Due. Project: step 4
 
 ### Week 11. April 1
