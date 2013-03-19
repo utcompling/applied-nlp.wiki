@@ -4,9 +4,7 @@
 
 ### Preamble
 
-Introduction
-
-This assignment involves creating logistic regression for a text classification tasks. The main tasks are using existing software for classification and extracting features for them to use in learning and making predictions.
+This assignment involves using logistic regression for a text classification tasks. The main tasks are using existing software for classification and extracting features for them to use in learning and making predictions.
 
 Notes:
 
@@ -20,13 +18,15 @@ Notes:
 
 If you don’t absolutely need to have words on paper, don’t print this homework description out -- it has a lot of example output that makes it lengthy, and it will be easier to do some cutting and pasting etc right from the web page.
 
+You may work on this homework in teams. Make sure to include the team members in the write-up. Only one submission is required per team. Teams are responsible for self-policing to ensure that everyone is helping get the work done. However, please get in touch with me if you feel someone is not working and you need help resolving the situation.
+
 #### Code set up and submitting your solutions
 
 Fork the [applied-nlp repository](https://github.com/utcompling/applied-nlp). (If you've already forked it, you'll need to fetch and merge upstream from the master repo---see [the instructions for forking](https://help.github.com/articles/fork-a-repo).) 
 
-Clone the Nak repository and follow the instructions so that you'll be able to run the `nak` command on the commandline.
+Clone the Nak repository and follow the instructions so that you'll be able to run the `nak` command on the commandline. 
 
-**Note for anyone who isn't a student in the class**: If you are trying this homework out after it is due, you may find that the contents of the repository have changed. In that case, you can download [version 0.3.0](https://github.com/utcompling/applied-nlp/archive/v0.3.0.tar.gz). (Also available as tag v0.3.0 in the repo.)
+**Note for anyone who isn't a student in the class**: If you are trying this homework out after it is due, you may find that the contents of the repository have changed. In that case, you can download [version 0.3.0](https://github.com/utcompling/applied-nlp/archive/v0.3.0.tar.gz). (Also available as tag v0.3.0 in the repo.) The version of Nak this homework requires is v1.1.1.
 
 Make sure you've completed the steps in the applied-nlp README.
 
@@ -114,7 +114,7 @@ Accuracy: 69.23076923076923
 
 *Written answer*: Train a classifier on the "test" file and evaluate it on the "train" file. Report the accuracy.
 
-Problem 2 - Prepositional Phrase Attachment [15 pts]
+#### Problem 2 - Prepositional Phrase Attachment [10 pts]
 
 Prepositional phrase attachment is the well-known task of resolving a common ambiguity in English syntax regarding whether a prepositional phrase attaches to the verb or the noun in sentences with the pattern Verb Noun_Phrase Prepositional_Phrase. An example is **I saw the man with the telescope**. If the prepositional phrase attaches to the verb, then the seeing was done with the telescope; if it attaches to the noun, it indicates that the man had the telescope in his possession. A clear difference can be seen with the following related examples.
 
@@ -187,7 +187,7 @@ Here the accuracy has decreased, so this has put too much importance on ensuring
 
 Find a good value for C that improves the accuracy on the development set. 
 
-Written answer. Report the best C you found and what accuracy you obtained.
+*Written answer*. Report the best C you found and what accuracy you obtained.
 
 Tip. You can easily check many possible values for C using the Unix command line. For example,
 
@@ -207,11 +207,11 @@ The simple set of features used for the ppa data above can definitely be improve
 * identify capitalized forms, e.g. noun_form=Xx for Texas and noun_form=XX for USA.
 * use word clusters derived from a large corpus (see the discussion of bitstrings in Ratnaparkhi et al (1994))
 
-Part (a). Written answer. Read Ratnaparkhi et al (1994) and in 1-3 paragraphs, describe how the clusters were generated and how the bitstrings encode that clustering.
+Part (a). *Written answer*. Read Ratnaparkhi et al (1994) and in 1-3 paragraphs, describe how the clusters were generated and how the bitstrings encode that clustering.
 
-Part (b). Implementation. Create extended ppa features by modifying ExtendedFeatureExtractor, following instructions in the code. Look at the suggestions above and also look at the training file to see if you can think of other features. You should come up with at least five new (types of) features, but are encouraged to do much more. Be creative! Look at the directions in ExtendedFeatureExtractor so that you can define features that will be output when the `--extended` option is given to PpaFeatures.
+Part (b). *Implementation*. Create extended ppa features by modifying ExtendedFeatureExtractor, following instructions in the code. Look at the suggestions above and also look at the training file to see if you can think of other features. You should come up with at least five new (types of) features, but are encouraged to do much more. Be creative! Look at the directions in ExtendedFeatureExtractor so that you can define features that will be output when the `--extended` option is given to PpaFeatures.
 
-Part (c). Written answer. Describe five of the features you added, and why you think they would be useful.
+Part (c). *Written answer*. Describe five of the features you added, and why you think they would be useful.
 
 **Tip**. Some resources have been imported for you:
 
@@ -234,9 +234,9 @@ $ for f in training devset; do echo $f; anlp run appliednlp.classify.PpaFeatures
 
 As before with the basic features, find an optimal C on the dev set with the extended features. (Note that this may change as you add more features.)  When you are satisfied that you cannot improve the performance any further, you can finally try out the test set! (Once you've done this, there is no going back to change the features any more.)
 
-Part (d). Written answer. Plot the performance **on the devset** of the basic and extended features for different values of C from .1 to 3 in .1 increments. You can do this with R, a spreadsheet program, or anything else that allows you to plot. You should use a line graph, and the values of C should be on the x-axis and the performance should be on the y-axis. Plot the lines for both basic and extended features together. You'll probably want the y-axis to go from 75 to 85.
+Part (d). *Written answer*. Plot the performance **on the devset** of the basic and extended features for different values of C from .1 to 3 in .1 increments. You can do this with R, a spreadsheet program, or anything else that allows you to plot. You should use a line graph, and the values of C should be on the x-axis and the performance should be on the y-axis. Plot the lines for both basic and extended features together. You'll probably want the y-axis to go from 75 to 85.
 
-Part (e). Written answer. You've now found the best C for the dev set for each feature set, so you can use those values to see performance on the *test* set. What is the performance using the basic features and the extended features, each with their best C?
+Part (e). *Written answer*. You've now found the best C for the dev set for each feature set, so you can use those values to see performance on the *test* set. What is the performance using the basic features and the extended features, each with their best C?
 
 **Note**: Don't forget that you need to generate basic and extended features for the test set and use the appropriate one for the corresponding training features.
 
@@ -274,9 +274,9 @@ Some examples have a higher probability for their most probable label than other
 
 Notice that the second line is the most confident, with a probability of 91.28 for Yes, while the sixth line is the least confident, with a probability of 50.92 for Yes. For this problem, you will sort all the predictions based on the second column probability (the probability of the best label), and then score the most confident examples, the least confident examples, and the band of examples in between.
 
-Part (a). Implementation. Write code to calculate how accuracy changes based on confidence. Implement this in the ConfidenceScorer object in the file ConfidenceScorer.scala. You must output the accuracy for the top-third most confident examples, the middle-third set of examples and the bottom-third least confident examples. 
+Part (a). *Implementation*. Write code to calculate how accuracy changes based on confidence. Implement this in the ConfidenceScorer object in the file ConfidenceScorer.scala. You must output the accuracy for the top-third most confident examples, the middle-third set of examples and the bottom-third least confident examples. 
 
-As an example, when it is done, you should be able to run it like this on the tennis data set like this:
+As an example, when it is done, you should be able to run it like this on the tennis data set.
 
 ```bash
 $ nak classify --train tennis/train --eval tennis/test --predictfile out/tennis.predictions.txt
@@ -287,12 +287,12 @@ Mid confidence accuracy: 75.00
 Low confidence accuracy:  25.00
 ```
 
-Except that you'll do this for the PPA dataset, which will give a more interesting result.
+Of course, you'll do this for the PPA dataset, which will give a more interesting result.
 
-Part (b). Written answer. Use your scoring implementation to calculate the accuracies of the three confidence bands for the PPA dataset for both basic and extended features on the PPA development data. Include the output in your answer.
+Part (b). *Written answer*. Use your scoring implementation to calculate the accuracies of the three confidence bands for the PPA dataset for both basic and extended features on the PPA development data. Include the output in your answer. In 1-3 paragraphs, discuss how you might take advantage of this property for learning or use of such models.
 
 
-#### Problem 5 - Other text classification
+#### Problem 5 - Another text classification data set [35 pts]
 
 Obtain another labeled dataset and do classification on it. Most of your work will be converting the raw data format into that needed by the classifiers (including doing feature extraction). You can choose any suitable data set you like, but here are a couple of suggestions:
 
@@ -301,9 +301,11 @@ Obtain another labeled dataset and do classification on it. Most of your work wi
 * Technion Repository of Text Categorization Datasets (many datasets, plus links to other repositories of text classification datasets)
 * The UCI Machine Learning Repository. (many datasets)
 
-Part (a). Implementation. Write the code for your implementation in a file TextClassify.scala in the appliednlp/classify source code directory.
+If you have another one you'd like to consider, send me an email and I'll let you know if it is okay.
 
-Part (b). Written answer. Describe:
+Part (a). *Implementation*. Write the code for your implementation in a file TextClassify.scala in the appliednlp/classify source code directory.
+
+Part (b). *Written answer*. Describe:
 
 * The dataset you chose and why. (1-2 paragraphs)
 * The features you used. Minimally, you need to have unigram word features, but you can really get quite creative with this, e.g. you could compute a topic model for the data set and then use the document topics and/or the topics themselves to generate features.
