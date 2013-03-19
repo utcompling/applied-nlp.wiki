@@ -22,13 +22,12 @@ You may work on this homework in teams. Make sure to include the team members in
 
 #### Code set up and submitting your solutions
 
-Fork the [applied-nlp repository](https://github.com/utcompling/applied-nlp). (If you've already forked it, you'll need to fetch and merge upstream from the master repo---see [the instructions for forking](https://help.github.com/articles/fork-a-repo).) 
+Fork the [applied-nlp repository](https://github.com/utcompling/applied-nlp). (If you've already forked it, you'll need to fetch and merge upstream from the master repo---see [the instructions for forking](https://help.github.com/articles/fork-a-repo).) Make sure you've completed the steps in the applied-nlp README such that you can run the `anlp` command on the commandline.
 
-Clone the Nak repository and follow the instructions so that you'll be able to run the `nak` command on the commandline. 
+Clone the [Nak repository](https://github.com/scalanlp/nak) and follow the instructions so that you'll be able to run the `nak` command on the commandline. 
 
-**Note for anyone who isn't a student in the class**: If you are trying this homework out after it is due, you may find that the contents of the repository have changed. In that case, you can download [version 0.3.0](https://github.com/utcompling/applied-nlp/archive/v0.3.0.tar.gz). (Also available as tag v0.3.0 in the repo.) The version of Nak this homework requires is v1.1.1.
+**Note for anyone who isn't a student in the class**: If you are trying this homework out after it is due, you may find that the contents of the repository have changed. In that case, you can download [version 0.3.0](https://github.com/utcompling/applied-nlp/archive/v0.3.0.tar.gz). (Also available as tag v0.3.0 in the repo.) The version of Nak this homework requires is [v1.1.1](https://github.com/scalanlp/nak/archive/v1.1.1.tar.gz).
 
-Make sure you've completed the steps in the applied-nlp README.
 
 Your implemented solutions will be done in the following two files (currently stubs):
 
@@ -42,7 +41,7 @@ You will work with classification datasets that are located in $NAK_DIR/data/cla
 
 #### Problem 1 - A good day to play tennis? [5 pts]
 
-Let’s start with a simple example problem from Tom Mitchell’s book Machine Learning (you don't need the book for this problem). The problem is to predict whether it is a good day to play tennis given various factors and some initial data that provides information about whether previous days were good or bad days for tennis. The factors include (in the format "Attribute: <List of Possible Values>"):
+Let’s start with a simple example problem from Tom Mitchell’s book Machine Learning (you don't need the book for this problem). The problem is to predict whether it is a good day to play tennis given various factors and some initial data that provides information about whether previous days were good or bad days for tennis. The factors include (in the format "Attribute: \<List of Possible Values\>"):
 
 ```
 Outlook: Sunny, Rain, Overcast
@@ -73,9 +72,7 @@ Outlook=Overcast,Temperature=Hot,Humidity=Normal,Wind=Weak,Yes
 Outlook=Rain,Temperature=Mild,Humidity=High,Wind=Strong,No
 ```
 
-Each instance consists of a list of attribute values, separated by commas, and the last element is the classification value. The value is "Yes" if it is a good day to play tennis based on the conditions, and "No" if it is not.
-
-What we are interested in for this toy example is to determine whether the probability of playing tennis is higher than the probability of not playing tennis. 
+Each instance consists of a list of attribute values, separated by commas, and the last element is the classification value. The value is "Yes" if it is a good day to play tennis based on the conditions, and "No" if it is not. What we are interested in for this toy example is to determine whether the probability of playing tennis is higher than the probability of not playing tennis. 
 
 The data includes a test set for the tennis task as well, provided in full here:
 
@@ -116,10 +113,10 @@ Accuracy: 69.23076923076923
 
 #### Problem 2 - Prepositional Phrase Attachment [10 pts]
 
-Prepositional phrase attachment is the well-known task of resolving a common ambiguity in English syntax regarding whether a prepositional phrase attaches to the verb or the noun in sentences with the pattern Verb Noun_Phrase Prepositional_Phrase. An example is **I saw the man with the telescope**. If the prepositional phrase attaches to the verb, then the seeing was done with the telescope; if it attaches to the noun, it indicates that the man had the telescope in his possession. A clear difference can be seen with the following related examples.
+Prepositional phrase attachment is the well-known task of resolving a common ambiguity in English syntax regarding whether a prepositional phrase attaches to the verb or the noun in sentences with the pattern Verb Noun_Phrase Prepositional_Phrase. An example is *I saw the man with the telescope*. If the prepositional phrase attaches to the verb, then the seeing was done with the telescope; if it attaches to the noun, it indicates that the man had the telescope in his possession. A clear difference can be seen with the following related examples.
 
-* Attach to the noun: **He ate the spaghetti with meatballs.**
-* Attach to the verb: **He ate the spaghetti with chopsticks.**
+* Attach to the noun: *He ate the spaghetti with meatballs.*
+* Attach to the verb: *He ate the spaghetti with chopsticks.*
 
 We can deal with this decision just like any simple labeling problem: each sentence receives a label V or N indicating the attachment decision, and we seek no potential gains by considering the other syntactic configurations in the same sentence.
 
@@ -142,7 +139,7 @@ Each row lists an abbreviated form of a prepositional phrase attachment. The fir
 4243 ate spaghetti with chopsticks V
 ```
 
-For this exercise, you will build a classifier that learns a model from the data in training and use it to classify new instances. You will develop your model using the material in devset. You must not personally inspect the contents of test — you will run your classifier on test only once (for problem 5), when you are done developing.
+For this exercise, you will build a classifier that learns a model from the data in training and use it to classify new instances. You will develop your model using the material in devset. You must not personally inspect the contents of test — you will run your classifier on test only once (for problem 3), when you are done developing.
 
 The first thing you must do is produce features from the ppa data in the format used previously for the tennis problem. Each of the four columns in the ppa data implicitly indicates a separate attribute – let’s call them verb, noun, prep, and prep_obj, respectively. To begin, we'll just create features that are based directly on the attributes and their values. So, a line like,
 
@@ -173,7 +170,7 @@ $ nak classify --train out/ppa.basic.training --eval out/ppa.basic.devset
 Accuracy: 82.00049517207229
 ```
 
-Ratnaparkhi et al (1994) obtain accuracies of around 80%, so we're doing well with just this much already.
+[Ratnaparkhi et al (1994)](http://acl.ldc.upenn.edu/H/H94/H94-1048.pdf) obtain accuracies of around 81-82% on the test set, so we're doing well with just this much already.
 
 Nak uses liblinear's L2-regularized logistic regression solver by default to estimate the parameters of the model. With this solver (and all of liblinear's other solvers), there is a parameter C which controls how much importance we give to having a simple model on the one hand and fitting the model to the training data on the other hand. Larger values of C give more importance to the latter consideration. One way of thinking about it is that we don't trust the training data fully, so we don't make the model parameters a perfect fit to the training data.
 
@@ -189,9 +186,11 @@ Find a good value for C that improves the accuracy on the development set.
 
 *Written answer*. Report the best C you found and what accuracy you obtained.
 
-Tip. You can easily check many possible values for C using the Unix command line. For example,
+*Tip*. You can easily check many possible values for C using the Unix command line. For example:
 
+```bash
 $ for i in {1..5}; do echo $i; nak classify --train out/ppa.basic.training --eval out/ppa.basic.devset -c $i; done
+```
 
 You should see multiple accuracy values go by, each one associated with the C value printed above it. (If this doesn't work, then you might not be using the bash shell.) You can also specify lists of specific values such as `for i in .5 1 1.5 2 2.5 5` for drilling down further.
 
@@ -205,18 +204,20 @@ The simple set of features used for the ppa data above can definitely be improve
 * are a stemmed version of the verb, e.g. verb_stem=caus from cause, causes, caused, and causing
 * identify all numbers, e.g. noun_form=number for 42, 1.5, 100,000, etc.
 * identify capitalized forms, e.g. noun_form=Xx for Texas and noun_form=XX for USA.
-* use word clusters derived from a large corpus (see the discussion of bitstrings in Ratnaparkhi et al (1994))
+* use word clusters derived from a large corpus (see the discussion of bitstrings in [Ratnaparkhi et al (1994)](http://acl.ldc.upenn.edu/H/H94/H94-1048.pdf)
 
 Part (a). *Written answer*. Read Ratnaparkhi et al (1994) and in 1-3 paragraphs, describe how the clusters were generated and how the bitstrings encode that clustering.
 
-Part (b). *Implementation*. Create extended ppa features by modifying ExtendedFeatureExtractor, following instructions in the code. Look at the suggestions above and also look at the training file to see if you can think of other features. You should come up with at least five new (types of) features, but are encouraged to do much more. Be creative! Look at the directions in ExtendedFeatureExtractor so that you can define features that will be output when the `--extended` option is given to PpaFeatures.
+Part (b). *Implementation*. Create extended ppa features by modifying ExtendedFeatureExtractor, following instructions in the code. Look at the suggestions above and also look at the training file to see if you can think of other features. You should come up with at least five new (types of) features, but are encouraged to do much more. Be creative! Look at the directions in ExtendedFeatureExtractor so that you can define features that will be output when the `--extended` option is given to PpaFeatures. 
+
+*Tip*: The bitstrings are *really* useful.
 
 Part (c). *Written answer*. Describe five of the features you added, and why you think they would be useful.
 
 **Tip**. Some resources have been imported for you:
 
 * The Porter stemmer is available via the stemmer object -- to get the stem of a word, you can call, for example, stemmer("walked").
-* The bitstrings supplied with the data set capture word clusters. They can be imported by using the --bitstrings option, which gives you a dictionary from words to BitVector objects. There is an example in the code of how you can use them, and the code for BitVectors (which is very rudimentary, not a serious implementation at all, but fine for the needs of this problem) is included in PrepAttach.scala.
+* The bitstrings supplied with the data set capture word clusters. They can be imported by using the `--bitstrings` option, which gives you a dictionary from words to BitVector objects. There is an example in the code of how you can use them, and the code for BitVectors (which is very rudimentary, not a serious implementation at all, but fine for the needs of this problem) is included in PrepAttach.scala.
 
 As you enable new features, you can try them out by generating new feature files and running the classifier. 
 
@@ -234,15 +235,15 @@ $ for f in training devset; do echo $f; anlp run appliednlp.classify.PpaFeatures
 
 As before with the basic features, find an optimal C on the dev set with the extended features. (Note that this may change as you add more features.)  When you are satisfied that you cannot improve the performance any further, you can finally try out the test set! (Once you've done this, there is no going back to change the features any more.)
 
-Part (d). *Written answer*. Plot the performance **on the devset** of the basic and extended features for different values of C from .1 to 3 in .1 increments. You can do this with R, a spreadsheet program, or anything else that allows you to plot. You should use a line graph, and the values of C should be on the x-axis and the performance should be on the y-axis. Plot the lines for both basic and extended features together. You'll probably want the y-axis to go from 75 to 85.
+Part (d). *Written answer*. Plot the performance **on the devset** of the basic and extended features for different values of C from .1 to 3 in .1 increments. You can do this with R, a spreadsheet program, or anything else that allows you to plot and then include the image in your PDF hand-in. You should use a line graph, and the values of C should be on the x-axis and the performance should be on the y-axis. Plot the lines for both basic and extended features together. You'll probably want the y-axis to go from 75 to 85.
 
 Part (e). *Written answer*. You've now found the best C for the dev set for each feature set, so you can use those values to see performance on the *test* set. What is the performance using the basic features and the extended features, each with their best C?
 
-**Note**: Don't forget that you need to generate basic and extended features for the test set and use the appropriate one for the corresponding training features.
+*Note*: Don't forget that you need to generate basic and extended features for the test set and use the appropriate one for the corresponding training features.
 
 ### Problem 4 - Classifier confidence and performance [20 pts]
 
-The classify command has an option `--predictfile` outputs a probability distribution for each instance, for example:
+The classify command has an option `--predictfile` that outputs a probability distribution for each instance, for example:
 
 ```bash
 $ nak classify --train tennis/train --eval tennis/test --predictfile out/tennis.predictions.txt
@@ -296,14 +297,14 @@ Part (b). *Written answer*. Use your scoring implementation to calculate the acc
 
 Obtain another labeled dataset and do classification on it. Most of your work will be converting the raw data format into that needed by the classifiers (including doing feature extraction). You can choose any suitable data set you like, but here are a couple of suggestions:
 
-* 20 Newsgroups
-* Annotated Enron email database. (See also the full Enron dataset.)
-* Technion Repository of Text Categorization Datasets (many datasets, plus links to other repositories of text classification datasets)
-* The UCI Machine Learning Repository. (many datasets)
+* [20 Newsgroups](http://qwone.com/~jason/20Newsgroups/)
+* [Annotated Enron email database](http://bailando.sims.berkeley.edu/enron_email.html). (See also [the full Enron dataset](http://www.cs.cmu.edu/~enron/).)
+* [Technion Repository of Text Categorization Datasets](http://techtc.cs.technion.ac.il/) (many datasets, plus links to other repositories of text classification datasets)
+* [The UCI Machine Learning Repository](http://archive.ics.uci.edu/ml/). (many datasets)
 
 If you have another one you'd like to consider, send me an email and I'll let you know if it is okay.
 
-Part (a). *Implementation*. Write the code for your implementation in a file TextClassify.scala in the appliednlp/classify source code directory.
+Part (a). *Implementation*. Write the code for your implementation in as the file TextClassify.scala in the appliednlp/classify source code directory.
 
 Part (b). *Written answer*. Describe:
 
