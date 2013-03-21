@@ -94,7 +94,7 @@ Spring Break. March 11-16
   * Named entity recognition
   * Label propagation
   * In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
-* Due. Homework 4: Classification
+* Due. [[Homework4]]: Classification
 
 ### Week 10. March 25
 * Topics
