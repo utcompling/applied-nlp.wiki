@@ -93,13 +93,14 @@ Spring Break. March 11-16
   * Part-of-speech Tagging
   * Named entity recognition
   * Label propagation
-  * In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
+
 * Due. [[Homework4]]: Classification
 
 ### Week 10. March 25
 * Topics
   * Actor-based programming with Akka
-  * PageRank
+  * PageRank  
+  * In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
 
 ### Week 11. April 1
 * Topics
