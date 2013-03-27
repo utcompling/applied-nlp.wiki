@@ -98,32 +98,30 @@ Spring Break. March 11-16
 
 ### Week 10. March 25
 * Topics
-  * Deduplication
+  * Actor-based programming with Akka
   * PageRank
-* Due. Project: step 4
 
 ### Week 11. April 1
 * Topics
   * Text analysis pipelines
   * Hadoop and [Spark](http://spark-project.org/)
   * [Amazon Web Services](https://aws.amazon.com/)
-* Due. Homework 5: Sentiment analysis
+* Due. Project: step 4
 
 ### Week 12. April 8
 * Topics
   * Geolocation
   * Spark 
-* Due. Project: step 5
 
 ### Week 13. April 15
 * Topics
   * Streaming data
-* Due. Homework 6: Scaling, visualization
+* Due. Homework 5: Scaling, visualization
 
 ### Week 14. April 22
 * Topics
   * Parsing
-* Due. Project: step 6
+* Due. Project: step 5
 
 ### Week 15. April 29
 * Topics
