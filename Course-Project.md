@@ -5,4 +5,3 @@ A major aspect of the course is the project, which will be developed in six phas
  - [Phase 3](Project3): Create interactive Twitter applications (e.g. bots and/or clusterers)
  - [Phase 4](Project4)
  - [Phase 5](Project5)
- - [Phase 6](Project6)
