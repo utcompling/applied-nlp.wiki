@@ -107,12 +107,12 @@ Spring Break. March 11-16
   * Text analysis pipelines
   * Hadoop and [Spark](http://spark-project.org/)
   * [Amazon Web Services](https://aws.amazon.com/)
-* Due. Project: step 4
 
 ### Week 12. April 8
 * Topics
   * Geolocation
   * Spark 
+* Due (4/8). [[Project4]]
 
 ### Week 13. April 15
 * Topics
