@@ -91,7 +91,6 @@ Spring Break. March 11-16
 ### Week 9. March 18
 * Topics
   * Part-of-speech Tagging
-  * Named entity recognition
   * Label propagation
 
 * Due. [[Homework4]]: Classification
@@ -100,23 +99,24 @@ Spring Break. March 11-16
 * Topics
   * Actor-based programming with Akka
   * PageRank  
-  * In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
+  
 
 ### Week 11. April 1
 * Topics
-  * Text analysis pipelines
-  * Hadoop and [Spark](http://spark-project.org/)
+  * Named entity recognition
+  * MapReduce, Hadoop and [Spark](http://spark-project.org/)
   * [Amazon Web Services](https://aws.amazon.com/)
+* In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
 
 ### Week 12. April 8
 * Topics
-  * Geolocation
-  * Spark 
+  * Spark
+  * Text analysis pipelines
 * Due (4/8). [[Project4]]
 
 ### Week 13. April 15
 * Topics
-  * Streaming data
+  * Geolocation
 * Due. Homework 5: Scaling, visualization
 
 ### Week 14. April 22
