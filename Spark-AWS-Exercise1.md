@@ -157,11 +157,13 @@ So, this puts the Spark license file onto HDFS. (There are [many other commands 
 
 Let's list the contents of HDFS again.
 
+```
 [root@ip-10-114-98-53 ~]# ephemeral-hdfs/bin/hadoop fs -ls
 Found 1 items
 -rw-r--r--   3 root supergroup       1571 2013-04-03 04:42 /user/root/Spark-license.txt
+```
 
-I of course could have kept the name LICENSE, but I gave it a new name on HDFS so that it is clear which file is which.
+I of course could have kept the name LICENSE, but I gave it a new name on HDFS so that it is clear which file is which in what follows. (A common beginner error is to try working with a file in HDFS, but to pick up a file that is on the local file system with the same name.)
 
 Let's now count the words in that file. In the Spark REPL, get the RDD for the file as follows (substituting your machine address at the appropriate place).
 
@@ -262,8 +264,6 @@ We only have one worker node---otherwise there would be more parts, one for each
 
 ```
 [root@ip-10-169-1-223 ~]# ephemeral-hdfs/bin/hadoop fs -get /user/root/spellcorrect-counts/part-00000 counts.txt
-[root@ip-10-169-1-223 ~]# head -5 counts
-head: cannot open `counts' for reading: No such file or directory
 [root@ip-10-169-1-223 ~]# head -5 counts.txt 
 (,68870)
 (deadly.,1)
