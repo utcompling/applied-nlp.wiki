@@ -1,21 +1,24 @@
 # Introduction
 
-Work with Spark, a distributed computation framework that is geared toward the kinds of iterative algorithms commonly used in machine learning. It also is incredibly more concise to write programs using it, compared to Hadoop. Spark itself is written in Scala, but it provides Scala, Java and Python APIs for using it.
+This exercise shows you how to work with Spark, a distributed computation framework that is geared toward the kinds of iterative algorithms commonly used in machine learning. It also is incredibly more concise to write programs using it, compared to Hadoop. Spark itself is written in Scala, but it provides Scala, Java and Python APIs for using it.
 
 There is lots of excellent documentation for Spark, including:
 
- - basic documentation
- - APIs: Scala, Java, Python
- - Course
+* Spark project documentation: 
+  * [Overview](http://spark-project.org/docs/latest/index.html)
+  * [Quickstart](http://spark-project.org/docs/latest/quick-start.html)
+  * [Scala Programming Guide](http://spark-project.org/docs/latest/scala-programming-guide.html)
+  * [Running Spark on EC2](http://spark-project.org/docs/latest/ec2-scripts.html)
+  * APIs: [Scala/Java](http://spark-project.org/docs/latest/api/core/index.html#package), [Python](http://spark-project.org/docs/latest/api/pyspark/index.html)
+* [The AMP Lab Big Data Mini Course](http://ampcamp.berkeley.edu/big-data-mini-course/)
 
 However, it can be hard for those new to the big data game to get started because usually there are various things left unsaid or assumed. This guide will attempt to take you from virtually zero to computing on the cloud with plenty of sign-posts along the way.
 
-With this tutorial, I'll attempt to give the steps that you need to complete things. In many cases, others already have extensive documentation that is relevant. If that documentation is perfect, I'll just provide the link. However, in many cases, I'll say what you need to do and then give a link with the text "additional documentation" after my own description---these links will provide useful supplementary information, but be prepared for much more additional information that is not immediately necessary.
+With this tutorial, I'll attempt to give the steps that you need to complete things without lots of extra distracting information. In many cases, others already have extensive documentation that is relevant. If that documentation is perfect, I'll just provide the link. However, in many cases, I'll say what you need to do and then give a link with the text "additional documentation" after my own description---these links will provide useful supplementary information, but be prepared for much more additional information that is not immediately relevant, or is too detailed for what you really need..
 
-# Key concepts
+Writing and running programs for big data truly do fall square under the terminology cloud computing (which is used loosely these days for just about anything that involves running code on other machines). Rather than running programs on the machine in front of you, it is possible to requisition machines from providers such as Amazon and Rackspace. With this model, you are essentially renting computation and storage, which typically reduces the costs for using large clusters of computers that you would otherwise have to purchase, install, and maintain yourself.
 
-* cloud computing: Rather than running programs on the machine in front of you, it is possible to requisition machines from providers such as Amazon and Rackspace. With this model, you are essentially renting computation and storage, which typically reduces the costs for using large clusters of computers that you would otherwise have to purchase, install, and maintain yourself.
-* master and slave/worker: In a cluster of machines, there is a designated computer (node) that directs the work to be done and makes sure that all of the nodes have work to do. I prefer the term 'worker', but 'slave' is used primarily in Spark.
+A key concept with this is the cluster, which is composed of a master computer (node) and multiple worker (a.k.a, "slave") nodes. In a cluster of machines, the master is a designated node that directs the work to be done and makes sure that all of the nodes have work to do and the workers then perform those tasks to the best of their abilities. I prefer the term 'worker', but 'slave' is used primarily in Spark.
 
 # Setup 
 
@@ -59,7 +62,9 @@ Note: while this guide shows how to run Spark on EC2 and perform some specific a
 
 The first thing we need to do is launch a cluster by requesting compute nodes. 
 
+```
 $ ./spark-ec2 -k spark-tutorial -i ~/.aws/spark-tutorial.pem -s 1 -w 360 launch SparkTutorial
+```
 
 This specifies the name of the key pair (with -k), the key file (-i), and the number of workers (-s). The -w option specifies that the setup can a certain number of seconds to wait for everything to be ready, etc. (`-w 360` allows it to wait for 6 minutes; where the default is 2 minutes).
 
@@ -144,7 +149,9 @@ ls: Cannot access .: No such file or directory.
 
 Oops! There aren't any files in the system yet. Let's put one there.
 
+```
 [root@ip-10-114-98-53 ~]# ephemeral-hdfs/bin/hadoop fs -put spark/LICENSE Spark-license.txt
+```
 
 So, this puts the Spark license file onto HDFS. (There are [many other commands to work with HDFS](http://hadoop.apache.org/docs/r0.19.0/hdfs_shell.html), including getting files on to and off of HDFS).
 
@@ -265,7 +272,7 @@ head: cannot open `counts' for reading: No such file or directory
 (Phosphorus,1)
 ```
 
-When there are multiple files (e.g. from when you are using more nodes to handle larger input data), it is more convenient to use [getmerg](http://hadoop.apache.org/docs/r0.19.0/hdfs_shell.html#getmerge), which gets all the files in an HDFS directory and copies them to a single file in the normal file system.
+When there are multiple files (e.g. from when you are using more nodes to handle larger input data), it is more convenient to use [getmerge](http://hadoop.apache.org/docs/r0.19.0/hdfs_shell.html#getmerge), which gets all the files in an HDFS directory and copies them to a single file in the normal file system.
 
 ```
 [root@ip-10-169-1-223 ~]# ephemeral-hdfs/bin/hadoop fs -getmerge /user/root/spellcorrect-counts countsmerge.txt
@@ -279,7 +286,7 @@ Spark also does allow you to write directly to the standard file system, bypassi
 biggerCounts.saveAsTextFile("/root/spellcorrect-counts-local-fs")
 ```
 
-It would be sitting right there on the local file system, no need to get it off HDFS. For this simple word counting example, that probably makes more sense, but in other cases, you are going to store some large result to HDFS so that another Spark job can pick it up and compute something useful with it.
+It will be sitting right there on the local file system, no need to get it off HDFS. For this simple word counting example, that probably makes more sense, but in other cases, you are going to store some large result to HDFS so that another Spark job can pick it up and compute something useful with it.
 
 # Wrap-up
 
