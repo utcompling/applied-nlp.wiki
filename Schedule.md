@@ -130,4 +130,4 @@ Spring Break. March 11-16
   * Wrap-up
 
 ### Finals week
-* Due. Project code and write-up
+* Due (5/13, 11am). Project code and write-up
