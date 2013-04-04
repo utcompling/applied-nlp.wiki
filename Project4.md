@@ -70,4 +70,25 @@ If there is something you'd like to work on---including something that has nothi
 
 ## Rubric
 
-TBA
+Your submission will be scored using the following rubric. Qualities of full-point submissions are given below each area.
+
+* Tshrdlu pull request: 10
+  * The code integrates with the Akka version of tshrdlu.
+  * Please indicate who the individuals involved in creating the pull request are. (Otherwise, only the person whose account is associated with the pull request will get credit.)
+* Coding: 20
+  * The code involves non-trivial implementation.
+  * The code demonstrates thought about program dependencies and flow.
+  * The code is organized and documented.
+* Writing: 30
+  * The write-up clearly explains what was done.
+  * The write-up has examples, including relevant output.
+  * The write-up provides analysis of output, as appropriate.
+  * The write-up has references to any papers, blog posts, or other resource that were used to complete the work.
+  * The write-up is professionally done (organized, free of spelling and grammar errors).
+* Creativity: 20
+  * The work shows original thought in selection of task, choosing algorithms for solving it, solutions to coding challenges, and analyzing their output.
+  * The work combines different ideas from the class in new ways.
+* Overall quality: 20
+  * The work as a whole is high quality.
+
+Make sure not to skimp on the write-up! You are welcome to use the style files for conferences like ACL and SIGIR if you are so inspired.
