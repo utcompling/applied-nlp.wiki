@@ -87,8 +87,8 @@ On my machine, `ssh` responds as following:
 
 If you get this one as well, you can link the `spark-tutorial.pem`
 
-    ➜  ~  cd .ssh 
-    ➜  .ssh  ln -s ../.aws/spark-tutorial.pem id_ecdsa
+    cd .ssh 
+    ln -s ../.aws/spark-tutorial.pem id_ecdsa
 
 No need for `-i` anymore. You can even `git push` into a repository on your cluster, but you can't push onto a branch you checked out. So I recommend
 
