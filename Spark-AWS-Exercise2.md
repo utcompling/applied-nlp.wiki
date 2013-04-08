@@ -103,7 +103,7 @@ So, let's attach the volume we created above to our master node. Look at [your i
 
 That's all you need for now, but if you want more information, there are many more details in [this AWS article about EBS](http://aws.amazon.com/articles/1667?).
 
-# Attach the volume to the master node and put data on HDFS
+# Look at the WEX data and put some of it on HDFS
 
 Now, go to the directory to inspect the data.
 
