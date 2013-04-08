@@ -53,8 +53,6 @@ Now boot up SBT and run the main method of the word count program.
 
 ```
 root@ip-10-169-18-49 spark-tutorial]# ./build 
-
-root@ip-10-159-62-80 spark-tutorial]# ./build 
 > run-main sparktutorial.WordCount spark://ec2-54-242-12-195.compute-1.amazonaws.com:7077 /root/spark target/scala-2.9.2/spark-tutorial_2.9.2-0.1.jar hdfs://ec2-54-242-12-195.compute-1.amazonaws.com:9000/user/root/input/README.md hdfs://ec2-54-242-12-195.compute-1.amazonaws.com:9000/user/root/readme-counts
 ```
 
@@ -64,6 +62,16 @@ http://ec2-54-242-12-195.compute-1.amazonaws.com:8080/
 
 You'll see that the WordCount program has been run in the "Completed Applications" part of the page, though it was such a trivial job you won't have seen the worker nodes getting fired up. We need more data to do that, so let's do that next.
 
+Once it is done, you can check that the output is where you asked it to be, and then get the counts as a single file using `-getmerge`.
+
+```bash
+[root@ip-10-169-18-49 spark-tutorial]# ~/ephemeral-hdfs/bin/hadoop fs -ls readme-counts
+Found 2 items
+-rw-r--r--   3 root supergroup       1375 2013-04-08 17:54 /user/root/readme-counts/part-00000
+-rw-r--r--   3 root supergroup       1555 2013-04-08 17:54 /user/root/readme-counts/part-00001
+[root@ip-10-169-18-49 spark-tutorial]# ~/ephemeral-hdfs/bin/hadoop fs -getmerge readme-counts local-readme-counts.txt
+```
+
 # Create EBS Volume with Wikipedia WEX data and attach it to the cluster
 
 Amazon has [public datasets](http://aws.amazon.com/datasets) available. This matters because it costs money to upload data to Amazon storage, to keep it there, to transfer it, etc. Even with free files, you need to make sure you are running instances in the same region as where the datasets are held.
@@ -72,7 +80,7 @@ Here, we'll work with Freebase's [Wikipedia Extraction (WEX)](http://aws.amazon.
 
 To get access to the WEX data, we need to create an EBS volume with the snapshot and attach it to our cluster. This is actually quite straightforward to do. To create the volume, go to [the volumes screen](https://console.aws.amazon.com/ec2/home?region=us-east-1#s=Volumes), and select the "Create Volume" button at the top of the screen. Fill out the information:
 * Volume type: select "Standard"
-* Size: The WEX data requires 66GB, but grab 100GB for this volume so that there is some space to create and work with subsets of the data.
+* Size: The WEX data requires 66GB, but grab 80GB for this volume so that there is some space to create and work with subsets of the data.
 * Availability zone: Use the same region as where your cluster is, e.g. if your cluster is on us-east-1b, then the EBS volume must be on us-east-1b (and not us-east-1a, etc) in order to be attached to your cluster.
 * Snapshot: choose `snap-1781757e WEX (Linux)`
 
@@ -128,7 +136,9 @@ So, even though our cluster can now manage the full data set, let's cut it down 
 
 To grab the first 50,000 articles, and getting just the plain text and not the XML, do the following.
 
+```bash
 root@ip-10-169-18-49 rawd]# head -50000 freebase-wex-2009-01-12-articles.tsv | awk -F "\\t" '{print $1"\t"$2"\t"$3"\t"$5}' > subset.tsv
+```
 
 This takes about 1-2 minutes and creates a file that is 363MB. Now put it on HDFS.
 
@@ -136,7 +146,7 @@ This takes about 1-2 minutes and creates a file that is 363MB. Now put it on HDF
 [root@ip-10-169-18-49 rawd]# ~/ephemeral-hdfs/bin/hadoop fs -copyFromLocal subset.tsv input
 ```
 
-You now have data---time to play!
+# Play with the data
 
 First, let's use the Spark shell *on the cluster*. Previously, we were just using Spark on the local machine: though it had access to HDFS, it did not spread the tasks out to the workers and instead computed everything on the master node. To kick the Spark shell off on the cluster, call it as follows:
 
