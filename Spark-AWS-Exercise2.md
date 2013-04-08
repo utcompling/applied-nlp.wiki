@@ -72,6 +72,14 @@ Found 2 items
 [root@ip-10-169-18-49 spark-tutorial]# ~/ephemeral-hdfs/bin/hadoop fs -getmerge readme-counts local-readme-counts.txt
 ```
 
+Often, after computing results like these, you'll often want to grab them off the cluster and copy them to your local machine. Use `scp` for this---run the following on your home machine:
+
+```bash
+$ scp -i ~/.aws/spark-tutorial.pem root@ec2-54-242-12-195.compute-1.amazonaws.com:/root/spark-tutorial/local-readme-counts.txt .
+```
+
+You can also do this with `ssh`.
+
 # Create EBS Volume with Wikipedia WEX data and attach it to the cluster
 
 Amazon has [public datasets](http://aws.amazon.com/datasets) available. This matters because it costs money to upload data to Amazon storage, to keep it there, to transfer it, etc. Even with free files, you need to make sure you are running instances in the same region as where the datasets are held.
