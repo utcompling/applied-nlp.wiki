@@ -12,3 +12,4 @@
 ### Spark
 
 * [Spark on AWS, Exercise 1](Spark-AWS-Exercise1): Launch clusters on Amazon's EC2 service and use Spark to count words in files, and work with HDFS.
+* [Spark on AWS, Exercise 2](Spark-AWS-Exercise2): Run standalone jobs using Spark, attach EBS volumes and work with larger files HDFS.
