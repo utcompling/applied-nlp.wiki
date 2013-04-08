@@ -80,6 +80,24 @@ $ scp -i ~/.aws/spark-tutorial.pem root@ec2-54-242-12-195.compute-1.amazonaws.co
 
 You can also do this with `ssh`.
 
+On my machine, `ssh` responds as following:
+
+    ssh root@ec2-67-202-39-227.compute-1.amazonaws.com
+    no such identity: /home/tass/.ssh/id_ecdsa: No such file or directory
+
+If you get this one as well, you can link the `spark-tutorial.pem`
+
+    cd .ssh 
+    ln -s ../.aws/spark-tutorial.pem id_ecdsa
+
+No need for `-i` anymore. You can even `git push` into a repository on your cluster, but you can't push onto a branch you checked out. So I recommend
+
+    git push root@ec2-67-202-39-227.compute-1.amazonaws.com:spark-tutorial master:update
+
+And on the cluster
+
+    git merge update
+
 # Create EBS Volume with Wikipedia WEX data and attach it to the cluster
 
 Amazon has [public datasets](http://aws.amazon.com/datasets) available. This matters because it costs money to upload data to Amazon storage, to keep it there, to transfer it, etc. Even with free files, you need to make sure you are running instances in the same region as where the datasets are held.
@@ -201,5 +219,4 @@ As an exercise, get these as a single file on the local machine with a single co
 # Wrap up
 
 Make sure to delete unneeded files and volumes, which otherwise will cost you. Detach the EBS volume you created for the WEX snapshot, and delete it.
-
 
