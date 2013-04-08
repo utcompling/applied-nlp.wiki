@@ -156,10 +156,10 @@ First, let's use the Spark shell *on the cluster*. Previously, we were just usin
 
 Once everything is booted up, go into paste mode and put in the following code:
 
+```scala
 scala> :paste
 // Entering paste mode (ctrl-D to finish)
 
-```scala
 val wex = sc.textFile("hdfs://ec2-54-242-12-195.compute-1.amazonaws.com:9000/user/root/input/subset.tsv")
 val wexCounts = wex
   .flatMap(line => line.split(" "))
