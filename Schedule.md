@@ -112,7 +112,7 @@ Spring Break. March 11-16
 * Topics
   * Spark
   * Text analysis pipelines
-* Due (4/8). [[Project4]]
+* Due (4/10). [[Project4]]
 
 ### Week 13. April 15
 * Topics
@@ -130,4 +130,4 @@ Spring Break. March 11-16
   * Wrap-up
 
 ### Finals week
-* Due. Project code and write-up
+* Due (5/13, 11am). Project code and write-up
