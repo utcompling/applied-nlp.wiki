@@ -100,34 +100,36 @@ Spring Break. March 11-16
   * Actor-based programming with Akka
   * PageRank  
   
-
 ### Week 11. April 1
 * Topics
   * Named entity recognition
   * MapReduce, Hadoop and [Spark](http://spark-project.org/)
   * [Amazon Web Services](https://aws.amazon.com/)
-* In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
+* In class exercise: [Launch clusters on Amazon's EC2 service and use Spark to count words in files, and work with HDFS](https://github.com/utcompling/applied-nlp/wiki/Spark-AWS-Exercise1)
+
 
 ### Week 12. April 8
 * Topics
   * Spark
-  * Text analysis pipelines
+  * Pseudo-grounding of text
+* In class exercise: [Run standalone jobs using Spark, attach EBS volumes and work with larger files HDFS.](https://github.com/utcompling/applied-nlp/wiki/Spark-AWS-Exercise2)
 * Due (4/10). [[Project4]]
 
 ### Week 13. April 15
 * Topics
-  * Geolocation
-* Due. Homework 5: Scaling, visualization
+  * Text processing pipelines
+* In class exercise: [Chalk tutorial for sentence detection, tagging and NER](https://github.com/scalanlp/chalk/wiki/Chalk-command-line-tutorial)
 
 ### Week 14. April 22
 * Topics
   * Parsing
-* Due. Project: step 5
+* Due. Homework 5: Scaling, visualization
 
 ### Week 15. April 29
 * Topics
-  * Project demos
+  * Project demos/presentations
   * Wrap-up
+* Due. Project: step 5
 
 ### Finals week
 * Due (5/13, 11am). Project code and write-up
