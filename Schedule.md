@@ -123,7 +123,7 @@ Spring Break. March 11-16
 ### Week 14. April 22
 * Topics
   * Parsing
-* Due. Homework 5: Scaling, visualization
+* Due (4/24). [Homework 5: Twitter sentiment analysis](Homework5)
 
 ### Week 15. April 29
 * Topics
