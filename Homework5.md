@@ -31,8 +31,10 @@ You will work with Twitter polarity classification datasets that are located in 
 **IMPORTANT**: It should be possible for me to clone your repository, compile and run the commands given below without any trouble. Make sure to test it out on a different machine from the one you developed on.
 
 You are welcome to use any tools you want provided you conform to the above requirement that everything necessary to compile and run the code works "out of the box" from your repository. You are encouraged to use Nak and Chalk, but don't have to. If you do, the use the following versions:
+
 * Nak v1.1.2-SNAPSHOT
 * Chalk v1.1.3-SNAPSHOT
+
 I'm currently working on turning those into proper releases and will inform the class when they are ready. If you run into what you think might be a bug with Nak or Chalk, please submit an issue right away.
 
 **Submission**: Submit your written answers on Blackboard as `<lastname>_<firstname>_hw5_answers.pdf`. Make sure to include the link to your fork of gpp at the top of the file.
@@ -322,7 +324,7 @@ For each of these, paste the relevant tweets you discuss into your response file
  
 Part (d) Written answer. Based on your experience creating features with the resources made available to you and having looked at the errors in detail, describe 2-3 additional strategies you think would help in this context, such as other forms of machine learning, additional linguistic processing, etc. Feel free to look up papers in the literature (and the opinion mining book by Pang and Lee) and use their findings as support/evidence.
 
-#### Extra credit
+### Extra credit
 
 There are various things you could do:
 
@@ -331,3 +333,29 @@ There are various things you could do:
 * Pull more emoticon data from Twitter and train models with a much larger set than what was provided in `data/emoticon` to see whether that improves that strategy. You might check out this relevant paper: [Lin and Kolcz (2012)](http://www.umiacs.umd.edu/~jimmylin/publications/Lin_Kolcz_SIGMOD2012.pdf).
 * Train models from all the data provided here and create an application that plots uses a saved polarity classification model to classify tweets for analysis or display. (This will likely tie into some of your class projects.)
 * Pull some tweets (like 20-30), apply your best model to them, and score them. Discuss the quality of your model's output. Consider comparing it to other online sentiment analysis tools.
+
+### Command line arguments to support
+
+They are discussed throughout the above homework, but for easy reference, these are the all arguments that you should support for the `exp` target of `bin/gpp`. Use [Scallop](https://github.com/Rogach/scallop) for this.
+
+```bash
+$ bin/gpp exp --help
+
+Classification application.
+
+For usage see below:
+	     
+  -c, --cost  <arg>       The cost parameter C. Bigger values means less
+                          regularization (more fidelity to the training set).
+                          (default = 1.0)
+  -d, --detailed          
+  -e, --eval  <arg>...    The files containing evalualation events.
+  -x, --extended          Use extended features.
+  -m, --method  <arg>     The type of solver to use. Possible values: majority,
+                          lexicon, or any liblinear solver type.
+                          (default = L2R_LR)
+  -t, --train  <arg>...   The files containing training events.
+  -v, --verbose           
+      --help              Show this message
+      --version           Show version of this program
+```
