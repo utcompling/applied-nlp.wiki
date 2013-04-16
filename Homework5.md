@@ -290,14 +290,16 @@ You'll probably find that you need to adjust the cost value to get better result
 
 We'll wrap up with a summary of your best results and a look at the output of your best model.
 
-Part (a). Written answer. For `debate08/dev.xml`, `hcr/dev.xml`, and `stanford/dev.xml` state your best score for each model and configuration, including which training set (d,h,e--for debate, HCR, and emoticon), feature set and parameters were involved. Do it as a table:
+Part (a). Written answer. For `debate08/dev.xml`, `hcr/dev.xml`, and `stanford/dev.xml` state your best score for each model and configuration, including which training set (d,h,e--for debate, HCR, and emoticon), feature set and parameters were involved. Do it as a table, e.g.:
 
+```
 | Model      | Training | Features | Cost  | Overall | Negative | Neutral | Positive | Average |
 |            |          |          | Value | F-score | F-score  | F-score | F-score  | F-score |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+------------------------------------------------------------------------------------------------
 LexiconRatio |          |          |       |         |          |         |          |         |
 L2R_LR       |          | Basic    |       |         |          |         |          |         |
 L2R_LR       |          | Extended |       |         |          |         |          |         |
+```
 
 Feel free to add other solver types if you have enabled them and are interested in trying them out.
 
