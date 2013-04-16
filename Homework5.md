@@ -260,7 +260,7 @@ For the lexicon classifier, it is just like you did for the other datasets, sinc
 Part (b). Written answer. In a paragraph or two, describe what happened, and why you think it did.
 
 
-#### Problem 5 - Train on noisy emoticon-labeled tweet [15 pts]
+#### Problem 5 - Train on noisy emoticon-labeled tweets [15 pts]
 
 Look in data/emoticon -- you'll see:
 
