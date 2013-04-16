@@ -10,7 +10,6 @@ Notes:
 
 * You should read all of the problems before starting.
 * It will be best to solve the problems in order since each one builds on the previous problem.
-* If you run into what you think might be a bug with Nak or Chalk, please let me know right away so I can fix it if it indeed is a bug.
 * Feel free to look at [the sentiment analysis homework on which this is based](http://nlp-s11.utcompling.com/assignments/sentiment-analysis). This homework cuts some aspects of that homework, like doing subjectivity analysis separately in a two-stage classification setup.
 * Tip: Check out Bo Pang and Lillian Lee's book: [Opinion Mining and Sentiment Analysis](http://www.cs.cornell.edu/home/llee/opinion-mining-sentiment-analysis-survey.html) (free online!)
 * If you have any questions or problems with any of the materials, don't hesitate to ask!
@@ -30,6 +29,11 @@ Your implemented solution will be a tagged version of your gpp fork and a PDF co
 You will work with Twitter polarity classification datasets that are located in `gpp/data`. Go to that directory and have a look at it. Note that all of the commands given in the problems assume that you are running them in the top-level `gpp` directory.
 
 **IMPORTANT**: It should be possible for me to clone your repository, compile and run the commands given below without any trouble. Make sure to test it out on a different machine from the one you developed on.
+
+You are welcome to use any tools you want provided you conform to the above requirement that everything necessary to compile and run the code works "out of the box" from your repository. You are encouraged to use Nak and Chalk, but don't have to. If you do, the use the following versions:
+* Nak v1.1.2-SNAPSHOT
+* Chalk v1.1.3-SNAPSHOT
+I'm currently working on turning those into proper releases and will inform the class when they are ready. If you run into what you think might be a bug with Nak or Chalk, please submit an issue right away.
 
 **Submission**: Submit your written answers on Blackboard as `<lastname>_<firstname>_hw5_answers.pdf`. Make sure to include the link to your fork of gpp at the top of the file.
 
