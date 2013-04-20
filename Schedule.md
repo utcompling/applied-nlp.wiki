@@ -129,7 +129,7 @@ Spring Break. March 11-16
 * Topics
   * Project demos/presentations
   * Wrap-up
-* Due. Project: step 5
+* Due (5/3). Project: step 5
 
 ### Finals week
-* Due (5/13, 11am). Project code and write-up
+* Due (5/13, 1pm). Project code and write-up
