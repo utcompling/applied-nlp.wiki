@@ -122,7 +122,9 @@ Spring Break. March 11-16
 
 ### Week 14. April 22
 * Topics
-  * Whistle-stop tour of further topics
+  * Randomized data structures and algorithms for NLP and machine learning.
+  * Whistle-stop tour of further topics.
+  * Guest talk by [Elizabeth Winkler](https://twitter.com/lizwinks) of [Mass Relevance](http://www.massrelevance.com/).
 * Due (4/24). [Homework 5: Twitter sentiment analysis](Homework5)
 
 ### Week 15. April 29
