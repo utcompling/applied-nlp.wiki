@@ -32,7 +32,7 @@ You will work with Twitter polarity classification datasets that are located in 
 
 You are welcome to use any tools you want provided you conform to the above requirement that everything necessary to compile and run the code works "out of the box" from your repository. You are encouraged to use Nak and Chalk, but don't have to. If you do, the use the following versions:
 
-* Nak v1.1.2-SNAPSHOT
+* Nak v1.1.2
 * Chalk v1.1.3-SNAPSHOT
 
 I'm currently working on turning those into proper releases and will inform the class when they are ready. If you run into what you think might be a bug with Nak or Chalk, please submit an issue right away.
@@ -58,7 +58,7 @@ As before, there is a train/dev/test split, with each split in its own XML file.
 
 The Stanford Twitter Sentiment dataset comes from the following paper:
 
-* Alec Go, Richa Bhayani, and Lei Huang. [Twitter sentiment classification using distant supervision](cs.wmich.edu/~tllake/fileshare/TwitterDistantSupervision09.pdf). Unpublished manuscript. Stanford University, 2009.
+* Alec Go, Richa Bhayani, and Lei Huang. [Twitter sentiment classification using distant supervision](http://cs.wmich.edu/~tllake/fileshare/TwitterDistantSupervision09.pdf). Unpublished manuscript. Stanford University, 2009.
 
 This dataset is much smaller, so it will be used only for evaluating models after they have been trained on the materials from the other datasets. 
 
