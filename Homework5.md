@@ -58,7 +58,7 @@ As before, there is a train/dev/test split, with each split in its own XML file.
 
 The Stanford Twitter Sentiment dataset comes from the following paper:
 
-* Alec Go, Richa Bhayani, and Lei Huang. [Twitter sentiment classification using distant supervision](http://www.stanford.edu/%7Ealecmgo/papers/TwitterDistantSupervision09.pdf). Unpublished manuscript. Stanford University, 2009.
+* Alec Go, Richa Bhayani, and Lei Huang. [Twitter sentiment classification using distant supervision](cs.wmich.edu/~tllake/fileshare/TwitterDistantSupervision09.pdf). Unpublished manuscript. Stanford University, 2009.
 
 This dataset is much smaller, so it will be used only for evaluating models after they have been trained on the materials from the other datasets. 
 
