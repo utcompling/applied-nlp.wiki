@@ -1,6 +1,6 @@
 # Course project, Phase 5
 
-**DUE**: May 3, 2013, 1pm CST
+**DUE**: May 6, 2013, 1pm CST
 
 ## Preamble
 
