@@ -71,10 +71,12 @@ One of the most important things to do when working on empirical natural languag
 
 If you have training data, then the easiest rule to follow is to find the majority class label and use that for labeling new instances. Using standard Unix tools, you can find this out for `data/debate08/train.xml` as follows:
 
+```bash
 $ grep 'label="' data/debate08/train.xml | cut -d ' ' -f4 | sort | uniq -c
     369 label="negative"
     143 label="neutral"
     283 label="positive"
+```
 
 So, negative is the majority label. However, you need to compute this in Scala code based on a sequence of labels. You need to write Scala code that will correctly parse command line arguments and be accessible by calling the "exp" target (which you need to add) of the bin/gpp bash script. (See the full help message at the bottom of this description for the options you should support.)
 
