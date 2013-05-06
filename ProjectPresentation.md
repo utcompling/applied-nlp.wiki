@@ -83,7 +83,7 @@ The presentations will be scored on the criteria below. There are 100 points tot
 * *High*: The demo works flawlessly and conveys the capabilities clearly.
 * *1337 haxor*: Your classmates want to abandon their own projects and join forces with you because yours is so awesome.
 
-##### Overall impression (20)
-  * *Low*: Student was uninspired and just went through the motions and got through the talk.
-  * *Medium*: Student communicates the material and the work done adequately.
-  * *High*: Student demonstrates high all around quality in delivery and materials, and shows enthusiasm for the work.
+#### Overall impression (20)
+* *Low*: Student was uninspired and just went through the motions and got through the talk.
+* *Medium*: Student communicates the material and the work done adequately.
+* *High*: Student demonstrates high all around quality in delivery and materials, and shows enthusiasm for the work.
