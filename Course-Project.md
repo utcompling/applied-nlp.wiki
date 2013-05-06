@@ -6,3 +6,4 @@ A major aspect of the course is the project, which will be developed in six phas
  - [Phase 4](Project4): Extended bot behavior w/ Akka or data analysis and visualization.
  - [Phase 5](Project5): Refine and extend the work from Phase 4.
  - [Project Presentation](ProjectPresentation): End-of-semester presentation of the course project.
+ - [Project Report](ProjectReport): The end-of-semester final report on the course project.
