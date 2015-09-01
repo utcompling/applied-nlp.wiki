@@ -1,12 +1,13 @@
 **Note**: These lists and links are non-exhaustive. Feel free to suggest additions that you think should be here!
 
-## Books
+## Books & Online Courses
 
 ### Natural Language Processing
 * Bird, Klein and Loper, [Natural Language Processing with Python](http://nltk.org/book/)
 * Jurafsky and Martin, [Speech and Language Processing](http://www.cs.colorado.edu/~martin/slp.html)
 * Lin and Dyer, [Data-Intensive Text Processing with MapReduce](http://lintool.github.com/MapReduceAlgorithms/index.html)
 * Manning and Schuetze, [Foundations of Statistical Natural Language Processing](http://www-nlp.stanford.edu/fsnlp/)
+* [NLP Stanford Coursera course](https://www.coursera.org/course/nlp)
 
 ### Information Retrieval
 * Manning, Raghavan, and Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/) *Note*: Free PDF/HTML of book available on book website!
@@ -14,6 +15,7 @@
 ### Machine Learning
 * Bishop, [Pattern Recognition and Machine Learning](http://research.microsoft.com/en-us/um/people/cmbishop/prml/)
 * Murphy, [Machine Learning: A Probabilistic Perspective](http://www.cs.ubc.ca/~murphyk/MLbook/index.html)
+* [Stanford Coursera course](https://www.coursera.org/learn/machine-learning/home/welcome)
 
 ### Learning Scala
 * Horstmann, [Scala for the Impatient](http://horstmann.com/scala/). Excellent for diving quickly into Scala.
