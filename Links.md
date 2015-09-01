@@ -16,6 +16,7 @@
 * Bishop, [Pattern Recognition and Machine Learning](http://research.microsoft.com/en-us/um/people/cmbishop/prml/)
 * Murphy, [Machine Learning: A Probabilistic Perspective](http://www.cs.ubc.ca/~murphyk/MLbook/index.html)
 * [Stanford Coursera course](https://www.coursera.org/learn/machine-learning/home/welcome)
+* [UW Coursera course](https://www.coursera.org/specializations/machine-learning)
 
 ### Learning Scala
 * Horstmann, [Scala for the Impatient](http://horstmann.com/scala/). Excellent for diving quickly into Scala.
